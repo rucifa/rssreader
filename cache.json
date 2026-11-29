@@ -604,21 +604,6 @@
           "wordCount": 1440,
           "title": "Chris’ Corner: Doin’ Stuff in CSS",
           "imageUrl": null
-        },
-        {
-          "id": "https://blog.codepen.io/?p=21887",
-          "author": "Chris Coyier",
-          "description": "CodePen has “feeds” for exploring content, like our Trending feed for showing off what’s popular lately all across CodePen, and our Following feed showing off the work of people you’ve chosen to follow on CodePen. Both of those require some fairly fancy technology to pull off! We’ve pulled this tech in-house, so we have more […]",
-          "link": "https://blog.codepen.io/2026/10/30/446-our-next-generation-of-feeds-is-here/",
-          "publishedOn": "2026-10-30T14:50:00.000Z",
-          "wordCount": 1025,
-          "title": "446: Our Next-Generation of Feeds is Here",
-          "enclosure": {
-            "url": "https://radio.codepenassets.com/cpr-446.mp3",
-            "length": "21329629",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
         }
       ]
     },
@@ -685,21 +670,6 @@
           "publishedOn": "2026-11-02T18:00:38.000Z",
           "wordCount": 1440,
           "title": "Chris’ Corner: Doin’ Stuff in CSS",
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.codepen.io/?p=21887",
-          "author": "Chris Coyier",
-          "description": "CodePen has “feeds” for exploring content, like our Trending feed for showing off what’s popular lately all across CodePen, and our Following feed showing off the work of people you’ve chosen to follow on CodePen. Both of those require some fairly fancy technology to pull off! We’ve pulled this tech in-house, so we have more […]",
-          "link": "https://blog.codepen.io/2026/10/30/446-our-next-generation-of-feeds-is-here/",
-          "publishedOn": "2026-10-30T14:50:00.000Z",
-          "wordCount": 1025,
-          "title": "446: Our Next-Generation of Feeds is Here",
-          "enclosure": {
-            "url": "https://radio.codepenassets.com/cpr-446.mp3",
-            "length": "21329629",
-            "type": "audio/mpeg"
-          },
           "imageUrl": null
         }
       ]

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-28T07:17:13.918Z</updated>
+    <updated>2026-11-29T06:50:36.965Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -702,26 +702,6 @@ What’s !important #20: GTA 6 Scroll Effects, Scrollspies, random() originally 
 作為英語系學生，在我遁入Linux與開源軟體計算機的世界之前，大學生活可以說是幾乎繞著他們打轉，譬如我可以一邊打甲級難度的艦隊季節活動，然後聽Atom Heart Mother，再切換到blender做軍機的3D建模。Pink Floyd的搖滾樂當作業用BGM很方便，因為一首歌都10分鐘以上XD]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[446: Our Next-Generation of Feeds is Here]]></title>
-        <id>https://blog.codepen.io/?p=21887</id>
-        <link href="https://blog.codepen.io/2026/10/30/446-our-next-generation-of-feeds-is-here/"/>
-        <updated>2026-10-30T14:50:00.000Z</updated>
-        <summary type="html"><![CDATA[CodePen has “feeds” for exploring content, like our Trending feed for showing off what’s popular lately all across CodePen, and our Following feed showing off the work of people you’ve chosen to follow on CodePen. Both of those require some fairly fancy technology to pull off! We’ve pulled this tech in-house, so we have more […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[446: Our Next-Generation of Feeds is Here]]></title>
-        <id>https://blog.codepen.io/?p=21887</id>
-        <link href="https://blog.codepen.io/2026/10/30/446-our-next-generation-of-feeds-is-here/"/>
-        <updated>2026-10-30T14:50:00.000Z</updated>
-        <summary type="html"><![CDATA[CodePen has “feeds” for exploring content, like our Trending feed for showing off what’s popular lately all across CodePen, and our Following feed showing off the work of people you’ve chosen to follow on CodePen. Both of those require some fairly fancy technology to pull off! We’ve pulled this tech in-house, so we have more […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
         </author>
     </entry>
     <entry>
