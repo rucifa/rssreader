@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398761",
+          "author": "Geoff Graham",
+          "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+          "publishedOn": "2026-11-27T16:01:31.000Z",
+          "wordCount": 2448,
+          "title": "Using light-dark() without getting caught out",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398743",
           "author": "Geoff Graham",
           "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -195,16 +205,6 @@
           "wordCount": 2786,
           "title": "What’s !important #20: GTA 6 Scroll Effects, Scrollspies, random()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/wi20-1.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397546",
-          "author": "Preethi",
-          "description": "A super scary way to go about tables using other layout techniques, like CSS Grid.\nThe Frankenstein Table originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/the-frankenstein-table/",
-          "publishedOn": "2026-10-29T13:47:08.000Z",
-          "wordCount": 2191,
-          "title": "The Frankenstein Table",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/zombie-table.jpg"
         }
       ]
     },
@@ -302,21 +302,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "author": "hello@smashingmagazine.com (Cosima Mielke)",
-          "description": "Let’s kick of November with a new collection of desktop wallpapers! Designed by creatives from across the globe, the wallpapers come in a variety of screen resolutions and can be downloaded for free. Enjoy!",
-          "link": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "publishedOn": "2026-10-31T08:00:00.000Z",
-          "wordCount": 4533,
-          "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
-          "enclosure": {
-            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/8edeb776-d8d5-4b5b-867f-6964f7addcd6/nov-17-colorful-autumn-preview-opt.png"
         }
       ]
     },
@@ -494,16 +479,6 @@
           "wordCount": 878,
           "title": "解決Sony Xperia 1系列長焦拍照不好的問題",
           "imageUrl": "https://ivonblog.com/posts/old-xperia-1-telephoto-camera-limitations/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/four-posters-of-my-college-years/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "我最喜歡的動漫 & 最喜歡的樂團。\n這四樣東西構成了我那個年代的大學青春文化：命運  大訂單、艦隊收藏、披頭四、平克弗洛伊德。\n\n作為英語系學生，在我遁入Linux與開源軟體計算機的世界之前，大學生活可以說是幾乎繞著他們打轉，譬如我可以一邊打甲級難度的艦隊季節活動，然後聽Atom Heart Mother，再切換到blender做軍機的3D建模。Pink Floyd的搖滾樂當作業用BGM很方便，因為一首歌都10分鐘以上XD",
-          "link": "https://ivonblog.com/posts/four-posters-of-my-college-years/",
-          "publishedOn": "2026-10-31T05:00:00.000Z",
-          "wordCount": 906,
-          "title": "四張海報看大學青春：從日本御宅文化，軍武迷，到英國搖滾",
-          "imageUrl": "https://ivonblog.com/posts/four-posters-of-my-college-years/featured.webp"
         }
       ]
     },
