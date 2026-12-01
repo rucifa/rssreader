@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=395601",
+          "author": "Preethi",
+          "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "publishedOn": "2026-11-30T14:51:09.000Z",
+          "wordCount": 3084,
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398761",
           "author": "Geoff Graham",
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -213,6 +223,36 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
+          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": 6223,
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "publishedOn": "2026-11-30T10:00:00.000Z",
+          "wordCount": 4692,
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
@@ -521,6 +561,16 @@
       "siteUrl": "https://blog.codepen.io",
       "articles": [
         {
+          "id": "https://blog.codepen.io/?p=22024",
+          "author": "Chris Coyier",
+          "description": "Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]",
+          "link": "https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/",
+          "publishedOn": "2026-11-30T14:38:24.000Z",
+          "wordCount": 1824,
+          "title": "Chris’ Corner: On JPEG XL",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.codepen.io/?p=21988",
           "author": "Chris Coyier",
           "description": "It was fun to read Julia Evans’ journey to just writing CSS again, from originally using Tailwind. It’s a very personal journey with personal reasons, and I like the realness of that. Like Julia never really used a build system, which is, dare I say, kind of the point of Tailwind. Without it, instead of […]",
@@ -587,6 +637,16 @@
       "feedUrl": "https://blog.codepen.io/feed/",
       "siteUrl": "https://blog.codepen.io",
       "articles": [
+        {
+          "id": "https://blog.codepen.io/?p=22024",
+          "author": "Chris Coyier",
+          "description": "Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]",
+          "link": "https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/",
+          "publishedOn": "2026-11-30T14:38:24.000Z",
+          "wordCount": 1824,
+          "title": "Chris’ Corner: On JPEG XL",
+          "imageUrl": null
+        },
         {
           "id": "https://blog.codepen.io/?p=21988",
           "author": "Chris Coyier",

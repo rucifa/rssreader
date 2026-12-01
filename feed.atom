@@ -2,10 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-30T07:33:38.542Z</updated>
+    <updated>2026-12-01T15:26:47.784Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
+        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
+        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
+        <updated>2026-12-01T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
+        <id>https://css-tricks.com/?p=395601</id>
+        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
+        <updated>2026-11-30T14:51:09.000Z</updated>
+        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
+CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris’ Corner: On JPEG XL]]></title>
+        <id>https://blog.codepen.io/?p=22024</id>
+        <link href="https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/"/>
+        <updated>2026-11-30T14:38:24.000Z</updated>
+        <summary type="html"><![CDATA[Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris’ Corner: On JPEG XL]]></title>
+        <id>https://blog.codepen.io/?p=22024</id>
+        <link href="https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/"/>
+        <updated>2026-11-30T14:38:24.000Z</updated>
+        <summary type="html"><![CDATA[Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Little Magic In December’s Hustle (2026 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</id>
+        <link href="https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"/>
+        <updated>2026-11-30T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
         <id>https://css-tricks.com/?p=398761</id>
