@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398723",
+          "author": "Daniel Schwarz",
+          "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-text-overflow-strings/",
+          "publishedOn": "2026-12-04T14:58:11.000Z",
+          "wordCount": 2621,
+          "title": "Strings in text-overflow: A Win for Truncated Text!",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=394943",
           "author": "Gabriel Shoyombo",
           "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -205,26 +215,6 @@
           "wordCount": 2007,
           "title": "RSS Club: CSS-Tricks Redesign Preview",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396817",
-          "author": "Stu Robson",
-          "description": "Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.\nTaming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/taming-typography-modern-css-reset/",
-          "publishedOn": "2026-11-05T14:55:31.000Z",
-          "wordCount": 4149,
-          "title": "Taming Typography: Building a Modern CSS Reset",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/02/text-wrap.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397777",
-          "author": "Geoff Graham",
-          "description": "The AI 2027 Conference is a live online day for designers and engineers on where AI stands today, what to expect in 2027, and where teams are getting it right.\nSmashing AI Conference originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/smashing-ai-conference/",
-          "publishedOn": "2026-11-04T15:02:51.000Z",
-          "wordCount": 1939,
-          "title": "Smashing AI Conference",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/all.png"
         }
       ]
     },
@@ -322,21 +312,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "author": "hello@smashingmagazine.com (Eric Bailey)",
-          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
-          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6875,
-          "title": "Making Immersive LLM Chat Experiences More Accessible",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
         }
       ]
     },
@@ -494,16 +469,6 @@
           "wordCount": 1170,
           "title": "Xperia Z開箱，在二手店花500塊買到的Sony經典機種",
           "imageUrl": "https://ivonblog.com/posts/sony-xperia-z-review/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/winbtrfs-usage/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "BTRFS作為Linux最先進的的檔案系統，已經有越來越多的Linux發行版將其作為預設選項，例如Fedora、openSUSE、Arch Linux，Ubuntu未來也可能使用BTRFS取代過去預設的EXT4。",
-          "link": "https://ivonblog.com/posts/winbtrfs-usage/",
-          "publishedOn": "2026-11-05T15:00:00.000Z",
-          "wordCount": 1177,
-          "title": "Windows系統如何讀取Linux的BTRFS硬碟：WinBTRFS使用 + 使用者權限映射教學",
-          "imageUrl": "https://ivonblog.com/posts/winbtrfs-usage/featured.webp"
         }
       ]
     },
