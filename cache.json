@@ -205,16 +205,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397890",
-          "author": "Geoff Graham",
-          "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-redesign-preview/",
-          "publishedOn": "2026-11-06T18:52:59.000Z",
-          "wordCount": 2007,
-          "title": "RSS Club: CSS-Tricks Redesign Preview",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
         }
       ]
     },
@@ -297,21 +287,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "author": "hello@smashingmagazine.com (Paul Boag)",
-          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
-          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": 3433,
-          "title": "A New Community For In-House UX People",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
         }
       ]
     },
@@ -459,16 +434,6 @@
           "wordCount": 1351,
           "title": "Sony手機原廠免費健檢活動 ～ 回娘家換電池維修記，優惠方案還算便宜",
           "imageUrl": "https://ivonblog.com/posts/xperia-10-v-sony-official-repair-experience/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/sony-xperia-z-review/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "居然在海德沃福買手機了，在零件小物區挖到了Sony Mobile第一代手機Xperia Z (C6602)，2013年推出的5吋方塊旗艦機，能開機啊，還能刷上Android 14。\n\n五百塊撿垃圾\n    \n\n    \n    \n        #\n    \n    \n\n二手商店海德沃福的零件小物區說是可以再利用的商品區，然而告示牌英文寫的是junk。雖然是junk嗎，但是其實仍有很多能用的3C產品，可就是太老了，Android系統太舊，不識貨的人就把他們丟在這裡便宜賣，細心留意的話能發現很多經典機種。",
-          "link": "https://ivonblog.com/posts/sony-xperia-z-review/",
-          "publishedOn": "2026-11-06T10:00:00.000Z",
-          "wordCount": 1170,
-          "title": "Xperia Z開箱，在二手店花500塊買到的Sony經典機種",
-          "imageUrl": "https://ivonblog.com/posts/sony-xperia-z-review/featured.webp"
         }
       ]
     },

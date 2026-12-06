@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T07:05:03.182Z</updated>
+    <updated>2026-12-06T06:55:13.760Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -646,48 +646,6 @@ CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tri
 悲しい海に沈む……原來防水手機不能在水下拍照啊。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: CSS-Tricks Redesign Preview]]></title>
-        <id>https://css-tricks.com/?p=397890</id>
-        <link href="https://css-tricks.com/css-tricks-redesign-preview/"/>
-        <updated>2026-11-06T18:52:59.000Z</updated>
-        <summary type="html"><![CDATA[Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.
-RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Xperia Z開箱，在二手店花500塊買到的Sony經典機種]]></title>
-        <id>https://ivonblog.com/posts/sony-xperia-z-review/</id>
-        <link href="https://ivonblog.com/posts/sony-xperia-z-review/"/>
-        <updated>2026-11-06T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[居然在海德沃福買手機了，在零件小物區挖到了Sony Mobile第一代手機Xperia Z (C6602)，2013年推出的5吋方塊旗艦機，能開機啊，還能刷上Android 14。
-
-五百塊撿垃圾
-    
-
-    
-    
-        #
-    
-    
-
-二手商店海德沃福的零件小物區說是可以再利用的商品區，然而告示牌英文寫的是junk。雖然是junk嗎，但是其實仍有很多能用的3C產品，可就是太老了，Android系統太舊，不識貨的人就把他們丟在這裡便宜賣，細心留意的話能發現很多經典機種。]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
-        <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
-        <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
-        <updated>2026-11-06T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Paul Boag)</name>
         </author>
     </entry>
 </feed>
