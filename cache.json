@@ -424,16 +424,6 @@
           "wordCount": 1534,
           "title": "射精初體驗 ～ 半強迫奪走處男的本子分享",
           "imageUrl": "https://ivonblog.com/posts/male-hajimete-no-ejaculation-doujinshi/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/xperia-10-v-sony-official-repair-experience/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "逐漸遠去的日常，回歸塵土的地獄。\n將Sony手機Xperia 10 V送原廠維修清潔，並以優惠價換電池的過程分享。\n\n沉睡在悲傷的海洋中\n    \n\n    \n    \n        #\n    \n    \n\n悲しい海に沈む……原來防水手機不能在水下拍照啊。",
-          "link": "https://ivonblog.com/posts/xperia-10-v-sony-official-repair-experience/",
-          "publishedOn": "2026-11-07T09:00:00.000Z",
-          "wordCount": 1351,
-          "title": "Sony手機原廠免費健檢活動 ～ 回娘家換電池維修記，優惠方案還算便宜",
-          "imageUrl": "https://ivonblog.com/posts/xperia-10-v-sony-official-repair-experience/featured.webp"
         }
       ]
     },
@@ -448,6 +438,16 @@
       "feedUrl": "https://www.chirue.com/feed/",
       "siteUrl": "https://www.chirue.com",
       "articles": [
+        {
+          "id": "https://www.chirue.com/?p=16427",
+          "author": "Fany",
+          "description": "Proxmox Virtual Environment 9.3（Proxmox VE 9.3，簡稱 PVE 9 […]",
+          "link": "https://www.chirue.com/proxmox-ve-9-3-new-features/",
+          "publishedOn": "2026-12-07T02:32:54.000Z",
+          "wordCount": 2129,
+          "title": "Proxmox VE 9.3 更新正式發布：八大強化重點一次看懂",
+          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/proxmox-ve-9-3-main-visual.jpg"
+        },
         {
           "id": "https://www.chirue.com/?p=16387",
           "author": "Susan",

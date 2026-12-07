@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T06:55:13.760Z</updated>
+    <updated>2026-12-07T07:28:10.213Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Proxmox VE 9.3 更新正式發布：八大強化重點一次看懂]]></title>
+        <id>https://www.chirue.com/?p=16427</id>
+        <link href="https://www.chirue.com/proxmox-ve-9-3-new-features/"/>
+        <updated>2026-12-07T02:32:54.000Z</updated>
+        <summary type="html"><![CDATA[Proxmox Virtual Environment 9.3（Proxmox VE 9.3，簡稱 PVE 9 […]]]></summary>
+        <author>
+            <name>Fany</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Strings in text-overflow: A Win for Truncated Text!]]></title>
         <id>https://css-tricks.com/?p=398723</id>
@@ -624,28 +634,6 @@ CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tri
         <summary type="html"><![CDATA[Chris & Shaw are chatting this week about the newfangled web technology, WebMCP. It involves new browser APIs like document.modelContext, meaning it needs to be a web standard, and that process is chugging along, but certainly not a done deal. That said, CodePen already has it conditionally implemented for browsers that support it, so you […]]]></summary>
         <author>
             <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sony手機原廠免費健檢活動 ～ 回娘家換電池維修記，優惠方案還算便宜]]></title>
-        <id>https://ivonblog.com/posts/xperia-10-v-sony-official-repair-experience/</id>
-        <link href="https://ivonblog.com/posts/xperia-10-v-sony-official-repair-experience/"/>
-        <updated>2026-11-07T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[逐漸遠去的日常，回歸塵土的地獄。
-將Sony手機Xperia 10 V送原廠維修清潔，並以優惠價換電池的過程分享。
-
-沉睡在悲傷的海洋中
-    
-
-    
-    
-        #
-    
-    
-
-悲しい海に沈む……原來防水手機不能在水下拍照啊。]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
 </feed>
