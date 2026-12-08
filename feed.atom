@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-07T07:28:10.213Z</updated>
+    <updated>2026-12-08T10:35:01.415Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Let’s Create random() CSS Shapes]]></title>
+        <id>https://css-tricks.com/?p=398876</id>
+        <link href="https://css-tricks.com/random-css-shapes/"/>
+        <updated>2026-12-07T15:08:32.000Z</updated>
+        <summary type="html"><![CDATA[In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!
+Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Temani Afif</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blog留言板全面停用，請見諒]]></title>
+        <id>https://ivonblog.com/posts/blog-comments-are-now-disabled/</id>
+        <link href="https://ivonblog.com/posts/blog-comments-are-now-disabled/"/>
+        <updated>2026-12-07T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[即日起「Ivon的部落格」的留言板功能全面停用，請見諒。從2022年以來累積的留言我不會刪除，就是封存。
+先說，我沒有要停止寫blog。因為有太多東西在Facebook等主流社群媒體發出來會被祖，例如我跟Arch Linux娘的調教日記，還有無修CG的Galgame心得文，所以一些東西還是會在blog更新。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Proxmox VE 9.3 更新正式發布：八大強化重點一次看懂]]></title>
         <id>https://www.chirue.com/?p=16427</id>
@@ -614,26 +636,6 @@ CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tri
     linear-gradient(180deg, #ffffff 0%, #eeeeee…]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[447: WebMCP Rules (and We Already Have It)]]></title>
-        <id>https://blog.codepen.io/?p=21880</id>
-        <link href="https://blog.codepen.io/2026/11/07/447-webmcp-rules-and-we-already-have-it/"/>
-        <updated>2026-11-07T20:15:31.000Z</updated>
-        <summary type="html"><![CDATA[Chris & Shaw are chatting this week about the newfangled web technology, WebMCP. It involves new browser APIs like document.modelContext, meaning it needs to be a web standard, and that process is chugging along, but certainly not a done deal. That said, CodePen already has it conditionally implemented for browsers that support it, so you […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[447: WebMCP Rules (and We Already Have It)]]></title>
-        <id>https://blog.codepen.io/?p=21880</id>
-        <link href="https://blog.codepen.io/2026/11/07/447-webmcp-rules-and-we-already-have-it/"/>
-        <updated>2026-11-07T20:15:31.000Z</updated>
-        <summary type="html"><![CDATA[Chris & Shaw are chatting this week about the newfangled web technology, WebMCP. It involves new browser APIs like document.modelContext, meaning it needs to be a web standard, and that process is chugging along, but certainly not a done deal. That said, CodePen already has it conditionally implemented for browsers that support it, so you […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
         </author>
     </entry>
 </feed>

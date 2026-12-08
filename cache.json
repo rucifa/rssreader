@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398876",
+          "author": "Temani Afif",
+          "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/random-css-shapes/",
+          "publishedOn": "2026-12-07T15:08:32.000Z",
+          "wordCount": 3965,
+          "title": "Let’s Create random() CSS Shapes",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398723",
           "author": "Daniel Schwarz",
           "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -296,6 +306,16 @@
       "siteUrl": "https://ivonblog.com/",
       "articles": [
         {
+          "id": "https://ivonblog.com/posts/blog-comments-are-now-disabled/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "即日起「Ivon的部落格」的留言板功能全面停用，請見諒。從2022年以來累積的留言我不會刪除，就是封存。\n先說，我沒有要停止寫blog。因為有太多東西在Facebook等主流社群媒體發出來會被祖，例如我跟Arch Linux娘的調教日記，還有無修CG的Galgame心得文，所以一些東西還是會在blog更新。",
+          "link": "https://ivonblog.com/posts/blog-comments-are-now-disabled/",
+          "publishedOn": "2026-12-07T12:00:00.000Z",
+          "wordCount": 669,
+          "title": "Blog留言板全面停用，請見諒",
+          "imageUrl": "https://ivonblog.com/posts/blog-comments-are-now-disabled/featured.webp"
+        },
+        {
           "id": "https://ivonblog.com/posts/ika-android-emulator/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
           "description": "這是一款適用於Linux的Android模擬器，叫做イカ，由DesktopECHO開發。\n\nIka是日語花枝的意思。我看乾脆叫它花枝模擬器吧。好笑的是開發者是想取名為墨魚的日文，但是被Google翻譯誤導了zzzz",
@@ -519,21 +539,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://blog.codepen.io/?p=21880",
-          "author": "Chris Coyier",
-          "description": "Chris & Shaw are chatting this week about the newfangled web technology, WebMCP. It involves new browser APIs like document.modelContext, meaning it needs to be a web standard, and that process is chugging along, but certainly not a done deal. That said, CodePen already has it conditionally implemented for browsers that support it, so you […]",
-          "link": "https://blog.codepen.io/2026/11/07/447-webmcp-rules-and-we-already-have-it/",
-          "publishedOn": "2026-11-07T20:15:31.000Z",
-          "wordCount": 971,
-          "title": "447: WebMCP Rules (and We Already Have It)",
-          "enclosure": {
-            "url": "https://radio.codepenassets.com/cpr-447.mp3",
-            "length": "20171022",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
         }
       ]
     },
@@ -583,21 +588,6 @@
           "enclosure": {
             "url": "https://radio.codepenassets.com/cpr-448.mp3",
             "length": "16973263",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.codepen.io/?p=21880",
-          "author": "Chris Coyier",
-          "description": "Chris & Shaw are chatting this week about the newfangled web technology, WebMCP. It involves new browser APIs like document.modelContext, meaning it needs to be a web standard, and that process is chugging along, but certainly not a done deal. That said, CodePen already has it conditionally implemented for browsers that support it, so you […]",
-          "link": "https://blog.codepen.io/2026/11/07/447-webmcp-rules-and-we-already-have-it/",
-          "publishedOn": "2026-11-07T20:15:31.000Z",
-          "wordCount": 971,
-          "title": "447: WebMCP Rules (and We Already Have It)",
-          "enclosure": {
-            "url": "https://radio.codepenassets.com/cpr-447.mp3",
-            "length": "20171022",
             "type": "audio/mpeg"
           },
           "imageUrl": null
