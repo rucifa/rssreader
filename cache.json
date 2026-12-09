@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398903",
+          "author": "Geoff Graham",
+          "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!\nWhat’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-23/",
+          "publishedOn": "2026-12-08T14:45:43.000Z",
+          "wordCount": 2925,
+          "title": "What’s !important Newsletter #23",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398876",
           "author": "Temani Afif",
           "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -112,6 +122,16 @@
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
         },
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398637",
+          "author": "Geoff Graham",
+          "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-22/",
+          "publishedOn": "2026-11-23T19:33:31.000Z",
+          "wordCount": 2636,
+          "title": "What’s !important Newsletter #22",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=396490",
           "author": "Steve Frenzel",
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -200,21 +220,6 @@
           "wordCount": 2936,
           "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397812",
-          "author": "Geoff Graham",
-          "description": "Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.\nCSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-version-20/",
-          "publishedOn": "2026-11-09T15:49:48.000Z",
-          "wordCount": 4758,
-          "title": "CSS-Tricks, Version 20",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-20-theme-tiggle.mp4",
-            "length": "7389584",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
         }
       ]
     },
@@ -223,6 +228,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "author": "hello@smashingmagazine.com (Luke Murphy)",
+          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedOn": "2026-12-08T10:00:00.000Z",
+          "wordCount": 4925,
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
           "author": "hello@smashingmagazine.com (Naima Nasrullah)",
@@ -306,6 +326,26 @@
       "siteUrl": "https://ivonblog.com/",
       "articles": [
         {
+          "id": "https://ivonblog.com/posts/apt-vs-apt-get-yukkuri/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "一個連博麗神社門口掃地巫女都想知道的問題：為什麼Ubuntu有分「apt」和「apt-get」的指令？\n\n  \n\n靈夢：「apt」和「apt-get」這兩個不是一樣的東西嗎？\n魔理沙：問的好啊！其實不一樣，而且不是apt比較新，apt-get就該被取代的關係。Ubuntu是基於Debian開發的，自然就繼承了apt工具。因為歷史原因，舊的apt-get和新的apt工具並存於現在的系統，依照用途使用適合的工具。",
+          "link": "https://ivonblog.com/posts/apt-vs-apt-get-yukkuri/",
+          "publishedOn": "2026-12-08T12:00:46.000Z",
+          "wordCount": 673,
+          "title": "用東方油庫里解說apt與apt-get的差別",
+          "imageUrl": "https://ivonblog.com/posts/apt-vs-apt-get-yukkuri/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/sword-arch-online/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "不準說Linux不好！\n\n  \n\n\n騙人的吧\n    \n\n    \n    \n        #\n    \n    \n\n很好….你很腦殘嗎….敢這樣講Linux不好用…….我死也不會放過你。我給你兩個選擇。",
+          "link": "https://ivonblog.com/posts/sword-arch-online/",
+          "publishedOn": "2026-12-08T10:00:46.000Z",
+          "wordCount": 1055,
+          "title": "很好，你很腦殘嗎，敢這樣說Linux不好用.......",
+          "imageUrl": "https://ivonblog.com/posts/sword-arch-online/featured.webp"
+        },
+        {
           "id": "https://ivonblog.com/posts/blog-comments-are-now-disabled/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
           "description": "即日起「Ivon的部落格」的留言板功能全面停用，請見諒。從2022年以來累積的留言我不會刪除，就是封存。\n先說，我沒有要停止寫blog。因為有太多東西在Facebook等主流社群媒體發出來會被祖，例如我跟Arch Linux娘的調教日記，還有無修CG的Galgame心得文，所以一些東西還是會在blog更新。",
@@ -314,6 +354,36 @@
           "wordCount": 669,
           "title": "Blog留言板全面停用，請見諒",
           "imageUrl": "https://ivonblog.com/posts/blog-comments-are-now-disabled/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/marasy-genso-yugi-piano-concert-2026-in-kaohsiung/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "高雄壽山，東方Project音樂會，迷你娃聚，還有開源的魔理沙八卦爐！\n第一次聽まらしぃ老師在台演出的東方Project音樂會。\n\n  \n\n感謝東方Project文文新聞資訊部抽獎的贈票，得以到中山大學逸仙館參加《幻想遊戲演奏會》，聽日本鋼琴家まらしぃ (Marashy) 先生用鋼琴演奏東方Project歌曲，並參加DPX大大的簡易娃聚。我想今天更大的娃聚主戰場在5公里以外駁二特區的FFK吧。",
+          "link": "https://ivonblog.com/posts/marasy-genso-yugi-piano-concert-2026-in-kaohsiung/",
+          "publishedOn": "2026-12-05T10:00:00.000Z",
+          "wordCount": 659,
+          "title": "高雄、Marashy、東方Project鋼琴音樂會、開源的魔理沙八卦爐",
+          "imageUrl": "https://ivonblog.com/posts/marasy-genso-yugi-piano-concert-2026-in-kaohsiung/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/meeting-with-itsxiaobai/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "居然真的跟寫blog的好友見面了，對方甚至還是高中生。因爲爲了參與對方發起類似瓶中信的簽名計劃而見面，幸好我沒有被賣去柬埔寨。\n又遇到了一個上網都開著NoScript的瘋子（稱讚味）\n對方不好意思露面，所以我順手從包裡拿出Fumo給他遮一下。",
+          "link": "https://ivonblog.com/posts/meeting-with-itsxiaobai/",
+          "publishedOn": "2026-12-01T18:00:00.000Z",
+          "wordCount": 665,
+          "title": "與小白見面討論Surface Linux與Degoogle經驗分享",
+          "imageUrl": "https://ivonblog.com/posts/meeting-with-itsxiaobai/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/linux-anxiety-is-the-dizziness-of-freedom/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "焦慮是自由的暈眩。Anxiety is the Dizziness of Freedom.\n\n現況就是，GNU/Linux生態系統的自由度，帶來的副作用就是容易讓人感到混亂與無序。至少相比Windows和macOS有一個相對標準的產品設計而言，Linux的標準太破碎了。",
+          "link": "https://ivonblog.com/posts/linux-anxiety-is-the-dizziness-of-freedom/",
+          "publishedOn": "2026-11-30T02:00:00.000Z",
+          "wordCount": 672,
+          "title": "自由帶來焦慮的暈眩：談Linux系統爲何會讓人覺得難用",
+          "imageUrl": "https://ivonblog.com/posts/linux-anxiety-is-the-dizziness-of-freedom/featured.webp"
         },
         {
           "id": "https://ivonblog.com/posts/ika-android-emulator/",
@@ -434,16 +504,6 @@
           "wordCount": 834,
           "title": "老牌的自由軟體可能被AI生成的新開源軟體給取代嗎？",
           "imageUrl": "https://ivonblog.com/posts/can-ai-generated-software-replace-established-open-source-projects/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/male-hajimete-no-ejaculation-doujinshi/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "html.content-warning-locked {\n    overflow: hidden;\n  }\n\n  html:has(#content-warning-accepted:not(:target) + .content-warning-overlay) {\n    overflow: hidden;\n  }\n\n  .content-warning-close-target {\n    position: fixed;\n    width: 1px;\n    height: 1px;\n    opacity: 0;\n    pointer-events: none;\n  }\n\n  #content-warning-accepted:target + .content-warning-overlay {\n    display: none;\n  }\n\n  .content-warning-overlay {\n    position: fixed;\n    inset: 0;\n    z-index: 1000;\n    display: grid;\n    place-items: center;\n    padding: 1.25rem;\n    background: rgba(0, 0, 0, 0.68);\n    color: #333333;\n    overflow: auto;\n  }\n\n  .content-warning-dialog {\n    width: min(92vw, 520px);\n    padding: 1.35rem 1.25rem 1.25rem;\n    text-align: center;\n    background:\n    linear-gradient(180deg, #ffffff 0%, #eeeeee…",
-          "link": "https://ivonblog.com/posts/male-hajimete-no-ejaculation-doujinshi/",
-          "publishedOn": "2026-11-09T13:00:00.000Z",
-          "wordCount": 1534,
-          "title": "射精初體驗 ～ 半強迫奪走處男的本子分享",
-          "imageUrl": "https://ivonblog.com/posts/male-hajimete-no-ejaculation-doujinshi/featured.webp"
         }
       ]
     },
@@ -458,6 +518,16 @@
       "feedUrl": "https://www.chirue.com/feed/",
       "siteUrl": "https://www.chirue.com",
       "articles": [
+        {
+          "id": "https://www.chirue.com/?p=16440",
+          "author": "Fany",
+          "description": "Proxmox Datacenter Manager 1.2（簡稱 PDM 1.2）於 2026 年 12 月 […]",
+          "link": "https://www.chirue.com/proxmox-datacenter-manager-1-2/",
+          "publishedOn": "2026-12-08T07:13:21.000Z",
+          "wordCount": 2247,
+          "title": "Proxmox Datacenter Manager 1.2 正式發布：十大強化重點一次看懂",
+          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/proxmox-datacenter-manager-1-2-main-visual-1.jpg"
+        },
         {
           "id": "https://www.chirue.com/?p=16427",
           "author": "Fany",

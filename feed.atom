@@ -2,10 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-08T10:35:01.415Z</updated>
+    <updated>2026-12-09T10:46:05.678Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[What’s !important Newsletter #23]]></title>
+        <id>https://css-tricks.com/?post_type=newsletters&amp;p=398903</id>
+        <link href="https://css-tricks.com/newsletter/whats-important-23/"/>
+        <updated>2026-12-08T14:45:43.000Z</updated>
+        <summary type="html"><![CDATA[Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!
+What’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[用東方油庫里解說apt與apt-get的差別]]></title>
+        <id>https://ivonblog.com/posts/apt-vs-apt-get-yukkuri/</id>
+        <link href="https://ivonblog.com/posts/apt-vs-apt-get-yukkuri/"/>
+        <updated>2026-12-08T12:00:46.000Z</updated>
+        <summary type="html"><![CDATA[一個連博麗神社門口掃地巫女都想知道的問題：為什麼Ubuntu有分「apt」和「apt-get」的指令？
+
+  
+
+靈夢：「apt」和「apt-get」這兩個不是一樣的東西嗎？
+魔理沙：問的好啊！其實不一樣，而且不是apt比較新，apt-get就該被取代的關係。Ubuntu是基於Debian開發的，自然就繼承了apt工具。因為歷史原因，舊的apt-get和新的apt工具並存於現在的系統，依照用途使用適合的工具。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[很好，你很腦殘嗎，敢這樣說Linux不好用.......]]></title>
+        <id>https://ivonblog.com/posts/sword-arch-online/</id>
+        <link href="https://ivonblog.com/posts/sword-arch-online/"/>
+        <updated>2026-12-08T10:00:46.000Z</updated>
+        <summary type="html"><![CDATA[不準說Linux不好！
+
+  
+
+
+騙人的吧
+    
+
+    
+    
+        #
+    
+    
+
+很好….你很腦殘嗎….敢這樣講Linux不好用…….我死也不會放過你。我給你兩個選擇。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How To Make Your Design System Documentation AI-Ready]]></title>
+        <id>https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/</id>
+        <link href="https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"/>
+        <updated>2026-12-08T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Luke Murphy)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proxmox Datacenter Manager 1.2 正式發布：十大強化重點一次看懂]]></title>
+        <id>https://www.chirue.com/?p=16440</id>
+        <link href="https://www.chirue.com/proxmox-datacenter-manager-1-2/"/>
+        <updated>2026-12-08T07:13:21.000Z</updated>
+        <summary type="html"><![CDATA[Proxmox Datacenter Manager 1.2（簡稱 PDM 1.2）於 2026 年 12 月 […]]]></summary>
+        <author>
+            <name>Fany</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Let’s Create random() CSS Shapes]]></title>
         <id>https://css-tricks.com/?p=398876</id>
@@ -36,6 +106,21 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
         <summary type="html"><![CDATA[Proxmox Virtual Environment 9.3（Proxmox VE 9.3，簡稱 PVE 9 […]]]></summary>
         <author>
             <name>Fany</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[高雄、Marashy、東方Project鋼琴音樂會、開源的魔理沙八卦爐]]></title>
+        <id>https://ivonblog.com/posts/marasy-genso-yugi-piano-concert-2026-in-kaohsiung/</id>
+        <link href="https://ivonblog.com/posts/marasy-genso-yugi-piano-concert-2026-in-kaohsiung/"/>
+        <updated>2026-12-05T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[高雄壽山，東方Project音樂會，迷你娃聚，還有開源的魔理沙八卦爐！
+第一次聽まらしぃ老師在台演出的東方Project音樂會。
+
+  
+
+感謝東方Project文文新聞資訊部抽獎的贈票，得以到中山大學逸仙館參加《幻想遊戲演奏會》，聽日本鋼琴家まらしぃ (Marashy) 先生用鋼琴演奏東方Project歌曲，並參加DPX大大的簡易娃聚。我想今天更大的娃聚主戰場在5公里以外駁二特區的FFK吧。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
     <entry>
@@ -76,6 +161,18 @@ It’s declared on …
 Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[與小白見面討論Surface Linux與Degoogle經驗分享]]></title>
+        <id>https://ivonblog.com/posts/meeting-with-itsxiaobai/</id>
+        <link href="https://ivonblog.com/posts/meeting-with-itsxiaobai/"/>
+        <updated>2026-12-01T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[居然真的跟寫blog的好友見面了，對方甚至還是高中生。因爲爲了參與對方發起類似瓶中信的簽名計劃而見面，幸好我沒有被賣去柬埔寨。
+又遇到了一個上網都開著NoScript的瘋子（稱讚味）
+對方不好意思露面，所以我順手從包裡拿出Fumo給他遮一下。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
     <entry>
@@ -138,6 +235,18 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
         <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自由帶來焦慮的暈眩：談Linux系統爲何會讓人覺得難用]]></title>
+        <id>https://ivonblog.com/posts/linux-anxiety-is-the-dizziness-of-freedom/</id>
+        <link href="https://ivonblog.com/posts/linux-anxiety-is-the-dizziness-of-freedom/"/>
+        <updated>2026-11-30T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[焦慮是自由的暈眩。Anxiety is the Dizziness of Freedom.
+
+現況就是，GNU/Linux生態系統的自由度，帶來的副作用就是容易讓人感到混亂與無序。至少相比Windows和macOS有一個相對標準的產品設計而言，Linux的標準太破碎了。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
     <entry>
@@ -230,6 +339,17 @@ Ika是日語花枝的意思。我看乾脆叫它花枝模擬器吧。好笑的�
 這可是用Rust + C++從頭寫起的瀏覽器呢，不基於Chromium也不使用Gecko更不是WebKit，與現有的瀏覽器擴充都不相容。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What’s !important Newsletter #22]]></title>
+        <id>https://css-tricks.com/?post_type=newsletters&amp;p=398637</id>
+        <link href="https://css-tricks.com/newsletter/whats-important-22/"/>
+        <updated>2026-11-23T19:33:31.000Z</updated>
+        <summary type="html"><![CDATA[Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!
+What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
         </author>
     </entry>
     <entry>
@@ -578,64 +698,6 @@ CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? 
         <summary type="html"><![CDATA[Shaw and Chris talk CSS Modules, a rather old bit of technology in the CSS-in-JS category. CodePen now supports them, which took a little work because the way they process code is a smidge unusual. We use CodePen Modules (with Sass!) here at CodePen so we knew we wanted to support them, but we got […]]]></summary>
         <author>
             <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CSS-Tricks, Version 20]]></title>
-        <id>https://css-tricks.com/?p=397812</id>
-        <link href="https://css-tricks.com/css-tricks-version-20/"/>
-        <updated>2026-11-09T15:49:48.000Z</updated>
-        <summary type="html"><![CDATA[Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.
-CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[射精初體驗 ～ 半強迫奪走處男的本子分享]]></title>
-        <id>https://ivonblog.com/posts/male-hajimete-no-ejaculation-doujinshi/</id>
-        <link href="https://ivonblog.com/posts/male-hajimete-no-ejaculation-doujinshi/"/>
-        <updated>2026-11-09T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[html.content-warning-locked {
-    overflow: hidden;
-  }
-
-  html:has(#content-warning-accepted:not(:target) + .content-warning-overlay) {
-    overflow: hidden;
-  }
-
-  .content-warning-close-target {
-    position: fixed;
-    width: 1px;
-    height: 1px;
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  #content-warning-accepted:target + .content-warning-overlay {
-    display: none;
-  }
-
-  .content-warning-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: grid;
-    place-items: center;
-    padding: 1.25rem;
-    background: rgba(0, 0, 0, 0.68);
-    color: #333333;
-    overflow: auto;
-  }
-
-  .content-warning-dialog {
-    width: min(92vw, 520px);
-    padding: 1.35rem 1.25rem 1.25rem;
-    text-align: center;
-    background:
-    linear-gradient(180deg, #ffffff 0%, #eeeeee…]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
 </feed>
