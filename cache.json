@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=396696",
+          "author": "Preethi",
+          "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.\n7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+          "publishedOn": "2026-12-09T15:05:36.000Z",
+          "wordCount": 3177,
+          "title": "7 CSS Features I Use For Writing Concise Code",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
+        },
+        {
           "id": "https://css-tricks.com/?post_type=newsletters&p=398903",
           "author": "Geoff Graham",
           "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!\nWhat’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -210,16 +220,6 @@
           "wordCount": 3719,
           "title": "Beyond 12 Columns: Designing Layouts With Personality",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396572",
-          "author": "Jens Oliver Meiert",
-          "description": "Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?\nCSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-using-declarations-just-once/",
-          "publishedOn": "2026-11-10T16:42:18.000Z",
-          "wordCount": 2936,
-          "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
         }
       ]
     },
@@ -228,6 +228,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+          "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "publishedOn": "2026-12-09T11:00:00.000Z",
+          "wordCount": 4113,
+          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
           "author": "hello@smashingmagazine.com (Luke Murphy)",
@@ -325,6 +340,26 @@
       "feedUrl": "https://ivonblog.com/index.xml",
       "siteUrl": "https://ivonblog.com/",
       "articles": [
+        {
+          "id": "https://ivonblog.com/posts/one-sony-main-phone-three-secondhand-phones-in-2026/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "2026年的現在，同時是索粉 + 果粉 + 谷粉，所以，我是三倍的智障。\n刻意買過季旗艦手機來用不奇怪吧？\n買二手機作為一種嗜好\n    \n\n    \n    \n        #\n    \n    \n\n用上市年份來推算我的手機用多久是不準確的，甚至會有人問我為何還不換新的要堅持用舊的，因為有可能買二手的啊XD 我有買二手機的嗜好。",
+          "link": "https://ivonblog.com/posts/one-sony-main-phone-three-secondhand-phones-in-2026/",
+          "publishedOn": "2026-12-10T07:00:00.000Z",
+          "wordCount": 1065,
+          "title": "1支Sony中階主力機，3支二手旗艦副機：我的手機使用現況",
+          "imageUrl": "https://ivonblog.com/posts/one-sony-main-phone-three-secondhand-phones-in-2026/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/fedora-linux-and-christian/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "我現在是半個基督徒了（？），因為每週末都會收到一位Fedora用戶寄給我的講道Email。\n難道還有基督徒專用的Linux發行版嗎。\n能跟同樣使用Linux當主力電腦（而不只是server用途）的朋友線下見面，我自然是充滿感激的，同時也建立了很多緣分的線。遇過NixOS，也遇過同樣使用Debian的。現在建立的其中一條聯繫當中，最特別的是一位資深Fedora使用者，他同時也是一名臺灣人牧師。",
+          "link": "https://ivonblog.com/posts/fedora-linux-and-christian/",
+          "publishedOn": "2026-12-09T15:00:00.000Z",
+          "wordCount": 649,
+          "title": "Fedora、Linux與基督教",
+          "imageUrl": "https://ivonblog.com/posts/fedora-linux-and-christian/featured.webp"
+        },
         {
           "id": "https://ivonblog.com/posts/apt-vs-apt-get-yukkuri/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
@@ -566,6 +601,21 @@
       "siteUrl": "https://blog.codepen.io",
       "articles": [
         {
+          "id": "https://blog.codepen.io/?p=22108",
+          "author": "Chris Coyier",
+          "description": "Chris chats with Bramus Van Damme on the Chrome Dev Relations team about creating this year’s CSS Wrapped. Of course there are loads of demos in CSS Wrapped showcasing all sorts of amazing things the web can do now, and Bramus has them on CodePen. His work keeping everything in sync how he needs was […]",
+          "link": "https://blog.codepen.io/2026/12/09/449-css-wrapped-2026-codepen-with-bramus-van-damme/",
+          "publishedOn": "2026-12-09T20:53:13.000Z",
+          "wordCount": 1055,
+          "title": "449: CSS Wrapped 2026 & CodePen with Bramus Van Damme",
+          "enclosure": {
+            "url": "https://radio.codepenassets.com/cpr-449.mp3",
+            "length": "27794453",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJDb2RlUGVuIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjY3NDE2NDI2fQ.clku8qpZ2_01G0Gomh4as8CkCE6OSZex6n-9dqRybpgMQ"
+        },
+        {
           "id": "https://blog.codepen.io/?p=22024",
           "author": "Chris Coyier",
           "description": "Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]",
@@ -593,21 +643,6 @@
           "publishedOn": "2026-11-16T16:52:41.000Z",
           "wordCount": 1581,
           "title": "Chris’ Corner: Sourcemaps",
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.codepen.io/?p=21962",
-          "author": "Chris Coyier",
-          "description": "Shaw and Chris talk CSS Modules, a rather old bit of technology in the CSS-in-JS category. CodePen now supports them, which took a little work because the way they process code is a smidge unusual. We use CodePen Modules (with Sass!) here at CodePen so we knew we wanted to support them, but we got […]",
-          "link": "https://blog.codepen.io/2026/11/10/448-css-modules-is-cool-again/",
-          "publishedOn": "2026-11-10T16:39:02.000Z",
-          "wordCount": 936,
-          "title": "448: CSS Modules is Cool Again",
-          "enclosure": {
-            "url": "https://radio.codepenassets.com/cpr-448.mp3",
-            "length": "16973263",
-            "type": "audio/mpeg"
-          },
           "imageUrl": null
         }
       ]
@@ -618,6 +653,21 @@
       "siteUrl": "https://blog.codepen.io",
       "articles": [
         {
+          "id": "https://blog.codepen.io/?p=22108",
+          "author": "Chris Coyier",
+          "description": "Chris chats with Bramus Van Damme on the Chrome Dev Relations team about creating this year’s CSS Wrapped. Of course there are loads of demos in CSS Wrapped showcasing all sorts of amazing things the web can do now, and Bramus has them on CodePen. His work keeping everything in sync how he needs was […]",
+          "link": "https://blog.codepen.io/2026/12/09/449-css-wrapped-2026-codepen-with-bramus-van-damme/",
+          "publishedOn": "2026-12-09T20:53:13.000Z",
+          "wordCount": 1055,
+          "title": "449: CSS Wrapped 2026 & CodePen with Bramus Van Damme",
+          "enclosure": {
+            "url": "https://radio.codepenassets.com/cpr-449.mp3",
+            "length": "27794453",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJDb2RlUGVuIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjY3NDE2NDI2fQ.clku8qpZ2_01G0Gomh4as8CkCE6OSZex6n-9dqRybpgMQ"
+        },
+        {
           "id": "https://blog.codepen.io/?p=22024",
           "author": "Chris Coyier",
           "description": "Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]",
@@ -645,21 +695,6 @@
           "publishedOn": "2026-11-16T16:52:41.000Z",
           "wordCount": 1581,
           "title": "Chris’ Corner: Sourcemaps",
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.codepen.io/?p=21962",
-          "author": "Chris Coyier",
-          "description": "Shaw and Chris talk CSS Modules, a rather old bit of technology in the CSS-in-JS category. CodePen now supports them, which took a little work because the way they process code is a smidge unusual. We use CodePen Modules (with Sass!) here at CodePen so we knew we wanted to support them, but we got […]",
-          "link": "https://blog.codepen.io/2026/11/10/448-css-modules-is-cool-again/",
-          "publishedOn": "2026-11-10T16:39:02.000Z",
-          "wordCount": 936,
-          "title": "448: CSS Modules is Cool Again",
-          "enclosure": {
-            "url": "https://radio.codepenassets.com/cpr-448.mp3",
-            "length": "16973263",
-            "type": "audio/mpeg"
-          },
           "imageUrl": null
         }
       ]

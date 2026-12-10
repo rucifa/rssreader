@@ -2,10 +2,84 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T10:46:05.678Z</updated>
+    <updated>2026-12-10T13:59:08.778Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[1支Sony中階主力機，3支二手旗艦副機：我的手機使用現況]]></title>
+        <id>https://ivonblog.com/posts/one-sony-main-phone-three-secondhand-phones-in-2026/</id>
+        <link href="https://ivonblog.com/posts/one-sony-main-phone-three-secondhand-phones-in-2026/"/>
+        <updated>2026-12-10T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年的現在，同時是索粉 + 果粉 + 谷粉，所以，我是三倍的智障。
+刻意買過季旗艦手機來用不奇怪吧？
+買二手機作為一種嗜好
+    
+
+    
+    
+        #
+    
+    
+
+用上市年份來推算我的手機用多久是不準確的，甚至會有人問我為何還不換新的要堅持用舊的，因為有可能買二手的啊XD 我有買二手機的嗜好。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[449: CSS Wrapped 2026 & CodePen with Bramus Van Damme]]></title>
+        <id>https://blog.codepen.io/?p=22108</id>
+        <link href="https://blog.codepen.io/2026/12/09/449-css-wrapped-2026-codepen-with-bramus-van-damme/"/>
+        <updated>2026-12-09T20:53:13.000Z</updated>
+        <summary type="html"><![CDATA[Chris chats with Bramus Van Damme on the Chrome Dev Relations team about creating this year’s CSS Wrapped. Of course there are loads of demos in CSS Wrapped showcasing all sorts of amazing things the web can do now, and Bramus has them on CodePen. His work keeping everything in sync how he needs was […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[449: CSS Wrapped 2026 & CodePen with Bramus Van Damme]]></title>
+        <id>https://blog.codepen.io/?p=22108</id>
+        <link href="https://blog.codepen.io/2026/12/09/449-css-wrapped-2026-codepen-with-bramus-van-damme/"/>
+        <updated>2026-12-09T20:53:13.000Z</updated>
+        <summary type="html"><![CDATA[Chris chats with Bramus Van Damme on the Chrome Dev Relations team about creating this year’s CSS Wrapped. Of course there are loads of demos in CSS Wrapped showcasing all sorts of amazing things the web can do now, and Bramus has them on CodePen. His work keeping everything in sync how he needs was […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[7 CSS Features I Use For Writing Concise Code]]></title>
+        <id>https://css-tricks.com/?p=396696</id>
+        <link href="https://css-tricks.com/7-css-features-for-concise-code/"/>
+        <updated>2026-12-09T15:05:36.000Z</updated>
+        <summary type="html"><![CDATA[A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.
+7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fedora、Linux與基督教]]></title>
+        <id>https://ivonblog.com/posts/fedora-linux-and-christian/</id>
+        <link href="https://ivonblog.com/posts/fedora-linux-and-christian/"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[我現在是半個基督徒了（？），因為每週末都會收到一位Fedora用戶寄給我的講道Email。
+難道還有基督徒專用的Linux發行版嗎。
+能跟同樣使用Linux當主力電腦（而不只是server用途）的朋友線下見面，我自然是充滿感激的，同時也建立了很多緣分的線。遇過NixOS，也遇過同樣使用Debian的。現在建立的其中一條聯繫當中，最特別的是一位資深Fedora使用者，他同時也是一名臺灣人牧師。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet Maturing Design Systems, A Brand-New Smashing Book]]></title>
+        <id>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</id>
+        <link href="https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"/>
+        <updated>2026-12-09T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[What’s !important Newsletter #23]]></title>
         <id>https://css-tricks.com/?post_type=newsletters&amp;p=398903</id>
@@ -667,37 +741,6 @@ Beyond 12 Columns: Designing Layouts With Personality originally handwritten and
 附圖是在Linux系統，跑一個界面跟Photoshop一樣但不是Photoshop的軟體，可編輯PSD。這就是號稱整套模仿Adobe產品的ArtCraft，開源免費。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?]]></title>
-        <id>https://css-tricks.com/?p=396572</id>
-        <link href="https://css-tricks.com/css-using-declarations-just-once/"/>
-        <updated>2026-11-10T16:42:18.000Z</updated>
-        <summary type="html"><![CDATA[Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?
-CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Jens Oliver Meiert</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[448: CSS Modules is Cool Again]]></title>
-        <id>https://blog.codepen.io/?p=21962</id>
-        <link href="https://blog.codepen.io/2026/11/10/448-css-modules-is-cool-again/"/>
-        <updated>2026-11-10T16:39:02.000Z</updated>
-        <summary type="html"><![CDATA[Shaw and Chris talk CSS Modules, a rather old bit of technology in the CSS-in-JS category. CodePen now supports them, which took a little work because the way they process code is a smidge unusual. We use CodePen Modules (with Sass!) here at CodePen so we knew we wanted to support them, but we got […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[448: CSS Modules is Cool Again]]></title>
-        <id>https://blog.codepen.io/?p=21962</id>
-        <link href="https://blog.codepen.io/2026/11/10/448-css-modules-is-cool-again/"/>
-        <updated>2026-11-10T16:39:02.000Z</updated>
-        <summary type="html"><![CDATA[Shaw and Chris talk CSS Modules, a rather old bit of technology in the CSS-in-JS category. CodePen now supports them, which took a little work because the way they process code is a smidge unusual. We use CodePen Modules (with Sass!) here at CodePen so we knew we wanted to support them, but we got […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
         </author>
     </entry>
 </feed>
