@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?page_id=394722",
+          "author": "Sunkanmi Fafowora",
+          "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+          "publishedOn": "2026-12-10T15:11:28.000Z",
+          "wordCount": 3467,
+          "title": "::highlight()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=396696",
           "author": "Preethi",
           "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.\n7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -341,6 +351,26 @@
       "siteUrl": "https://ivonblog.com/",
       "articles": [
         {
+          "id": "https://ivonblog.com/posts/open-source-is-not-free-software-foss-vs-floss/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "「FLOSS」跟「FOSS」差在哪？\n一張不是很準確的自製梗圖：\n\n  \n\n我先說吧，除非你是像Steam的老闆G胖那樣是公認的gigachad，否則企業蹭開源軟體，又想偷偷靠閉源軟體賺錢，一定會被攻擊的。\n有人會堅持，你要講「FLOSS」才對，講「FOSS」顯的你還不夠純潔，而是市儈。",
+          "link": "https://ivonblog.com/posts/open-source-is-not-free-software-foss-vs-floss/",
+          "publishedOn": "2026-12-11T09:00:46.000Z",
+          "wordCount": 675,
+          "title": "開源不等於自由：從FOSS與FLOSS軟體的差別，談使用者的自由權利",
+          "imageUrl": "https://ivonblog.com/posts/open-source-is-not-free-software-foss-vs-floss/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/soundpeats-gofree-2s-review/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "SoundPeats GoFree 2S是2026年推出的運動藍牙耳機。主打高音質、開放式、長續航。\n本篇文章讓Ivon解說，並分享我實際戴這個耳機去爬山健行的經驗。\n\n  \n\n\n1. 外觀\n    \n\n    \n    \n        #\n    \n    \n\nSoundPeats GoFree 2S是2026年上市的藍牙耳機，定價$3,900臺幣。不過撰文當下有早鳥預購的特價活動，僅$2,390臺幣就能入手。",
+          "link": "https://ivonblog.com/posts/soundpeats-gofree-2s-review/",
+          "publishedOn": "2026-12-11T03:00:00.000Z",
+          "wordCount": 1068,
+          "title": "SoundPeats GoFree 2S評價，高CP值的高音質開放式耳掛耳機",
+          "imageUrl": "https://ivonblog.com/posts/soundpeats-gofree-2s-review/featured.webp"
+        },
+        {
           "id": "https://ivonblog.com/posts/one-sony-main-phone-three-secondhand-phones-in-2026/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
           "description": "2026年的現在，同時是索粉 + 果粉 + 谷粉，所以，我是三倍的智障。\n刻意買過季旗艦手機來用不奇怪吧？\n買二手機作為一種嗜好\n    \n\n    \n    \n        #\n    \n    \n\n用上市年份來推算我的手機用多久是不準確的，甚至會有人問我為何還不換新的要堅持用舊的，因為有可能買二手的啊XD 我有買二手機的嗜好。",
@@ -529,16 +559,6 @@
           "wordCount": 1531,
           "title": "去成大參加Galgame愛好者的線下聚會",
           "imageUrl": "https://ivonblog.com/posts/ncku-galgame-literature-session-2026-11-13/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/can-ai-generated-software-replace-established-open-source-projects/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "老牌開源軟體可能被AI生成的新軟體給取代嗎？\n老東西，你的替身最沒用啦….。\n自從真的有開發者明目張膽的叫AI抄了一整套Adobe系列的軟體，我就在想這問題。\n附圖是在Linux系統，跑一個界面跟Photoshop一樣但不是Photoshop的軟體，可編輯PSD。這就是號稱整套模仿Adobe產品的ArtCraft，開源免費。",
-          "link": "https://ivonblog.com/posts/can-ai-generated-software-replace-established-open-source-projects/",
-          "publishedOn": "2026-11-11T03:00:46.000Z",
-          "wordCount": 834,
-          "title": "老牌的自由軟體可能被AI生成的新開源軟體給取代嗎？",
-          "imageUrl": "https://ivonblog.com/posts/can-ai-generated-software-replace-established-open-source-projects/featured.webp"
         }
       ]
     },
