@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398648",
+          "author": "Declan Chidlow",
+          "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/styling-audio-video-css/",
+          "publishedOn": "2026-12-11T14:41:32.000Z",
+          "wordCount": 3289,
+          "title": "Styling <audio> and <video> with CSS",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=394722",
           "author": "Sunkanmi Fafowora",
           "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -220,16 +230,6 @@
           "wordCount": 2916,
           "title": "10 Big Ol’ 2027 Black Friday Deals",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397598",
-          "author": "Andy Clarke",
-          "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/beyond-12-columns/",
-          "publishedOn": "2026-11-12T16:06:55.000Z",
-          "wordCount": 3719,
-          "title": "Beyond 12 Columns: Designing Layouts With Personality",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
         }
       ]
     },
@@ -238,6 +238,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": 8504,
+          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
           "author": "hello@smashingmagazine.com (Cosima Mielke)",
@@ -327,21 +342,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
-          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6061,
-          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
         }
       ]
     },
@@ -350,6 +350,16 @@
       "feedUrl": "https://ivonblog.com/index.xml",
       "siteUrl": "https://ivonblog.com/",
       "articles": [
+        {
+          "id": "https://ivonblog.com/posts/try-sony-xperia-1-viii-camera/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "作為主力拍照機是Xperia 1 III的用戶，決定再給Sony一次機會，實際帶出去用，深入的嘗試Xperia 1 VIII，拍各種場景的照片，評測拍照的改進有多大，並且能解決我什麼問題。\n\n  \n\n\n1. 前\n    \n\n    \n    \n        #\n    \n    \n\n幾個月前我寫了：體驗Xperia 1 VIII讓我決定以後還是別買Sony手機了一文。經過深入測試後，有了改觀。",
+          "link": "https://ivonblog.com/posts/try-sony-xperia-1-viii-camera/",
+          "publishedOn": "2026-12-12T04:00:00.000Z",
+          "wordCount": 1272,
+          "title": "Xperia 1 VIII拍照深入評測報告：跟舊機Xperia 1 III相比有什麼進步？",
+          "imageUrl": "https://ivonblog.com/posts/try-sony-xperia-1-viii-camera/featured.webp"
+        },
         {
           "id": "https://ivonblog.com/posts/open-source-is-not-free-software-foss-vs-floss/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
@@ -602,16 +612,6 @@
           "wordCount": 2230,
           "title": "Cloudflare One 統一納管雲地邊界，取代傳統防火牆與 VPN",
           "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/11/cloudflare-one-hybrid-cloud-edge-1024x687.jpg"
-        },
-        {
-          "id": "https://www.chirue.com/?p=16364",
-          "author": "Susan",
-          "description": "本文依據 Cloudflare Connect 2026 年度盛會中現場演講所整理，透過 Cloudflare […]",
-          "link": "https://www.chirue.com/cloudflare-connect-2026-ai-agent/",
-          "publishedOn": "2026-11-12T06:35:43.000Z",
-          "wordCount": 2167,
-          "title": "Cloudflare Connect 2026 第一手資訊｜直擊 Cloudflare 如何保護 AI Agent 新世代",
-          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/11/cloudflare-connect-2026.png"
         }
       ]
     },
