@@ -539,16 +539,6 @@
           "wordCount": 843,
           "title": "「骨傳導」與「氣傳導」開放式耳機是不一樣的東西",
           "imageUrl": "https://ivonblog.com/posts/open-ear-earbuds-bone-vs-air-conduction/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/install-ota-updates-and-keep-root-on-lineageos/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "Install OTA updates and keep root on your LineageOS.\n討論永久保持root權限的方法。\n刷了LineageOS的Android手機，如何在OTA更新後如何保持Root權限？其實不用電腦進Fastboot重刷，我們只要抓住A/B分區更新後的「那個瞬間」寫入就行，就能傳承root之力給下一代系統。",
-          "link": "https://ivonblog.com/posts/install-ota-updates-and-keep-root-on-lineageos/",
-          "publishedOn": "2026-11-14T04:00:46.000Z",
-          "wordCount": 1173,
-          "title": "LineageOS如何在OTA系統更新後維持Root權限，適用Magisk / APatch / KernelSU",
-          "imageUrl": "https://ivonblog.com/posts/install-ota-updates-and-keep-root-on-lineageos/featured.webp"
         }
       ]
     },

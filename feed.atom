@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-13T12:51:53.048Z</updated>
+    <updated>2026-12-14T13:30:13.165Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -722,18 +722,6 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         <summary type="html"><![CDATA[開放式藍牙耳機是不是智商稅呢？
 我想先釐清一個問題。從外形來看，「骨傳導開放式耳機」與「氣傳導開放式耳機」是很容易搞混的兩種類型。
 同樣是免將耳機塞進耳道裡，就能聽到聲音。在接觸開放式藍牙耳機以前，我一直誤以為這類產品使用的就叫做骨傳導技術。但是我經過研究後才發現原理不同，是不同的東西，價格當然也差很多。]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LineageOS如何在OTA系統更新後維持Root權限，適用Magisk / APatch / KernelSU]]></title>
-        <id>https://ivonblog.com/posts/install-ota-updates-and-keep-root-on-lineageos/</id>
-        <link href="https://ivonblog.com/posts/install-ota-updates-and-keep-root-on-lineageos/"/>
-        <updated>2026-11-14T04:00:46.000Z</updated>
-        <summary type="html"><![CDATA[Install OTA updates and keep root on your LineageOS.
-討論永久保持root權限的方法。
-刷了LineageOS的Android手機，如何在OTA更新後如何保持Root權限？其實不用電腦進Fastboot重刷，我們只要抓住A/B分區更新後的「那個瞬間」寫入就行，就能傳承root之力給下一代系統。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
