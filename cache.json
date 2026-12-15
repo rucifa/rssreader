@@ -12,6 +12,26 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?page_id=399644",
+          "author": "Daniel Schwarz",
+          "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+          "publishedOn": "2026-12-15T14:50:05.000Z",
+          "wordCount": 2967,
+          "title": "frame-sizing",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398198",
+          "author": "Geoff Graham",
+          "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\nClarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-random-cache/",
+          "publishedOn": "2026-12-14T14:48:55.000Z",
+          "wordCount": 4077,
+          "title": "Clarifying random() Cache",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=398648",
           "author": "Declan Chidlow",
           "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -229,6 +249,21 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedOn": "2026-12-15T10:00:00.000Z",
+          "wordCount": 4698,
+          "title": "Debugging Mobile Applications On Real Devices",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "author": "hello@smashingmagazine.com (Soumyo Chaki)",
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
@@ -340,6 +375,26 @@
       "feedUrl": "https://ivonblog.com/index.xml",
       "siteUrl": "https://ivonblog.com/",
       "articles": [
+        {
+          "id": "https://ivonblog.com/posts/foss-android-lightweight-webview-browsers/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "你想找不佔空間、容量小於10MB的瀏覽器App？可以試試「基於WebView」的瀏覽器。\n\n  \n\nAndroid手機都有內建「Android系統WebView」這個系統服務，套件名稱com.google.android.webview，也就是一個基於Chromium開發的瀏覽器引擎。",
+          "link": "https://ivonblog.com/posts/foss-android-lightweight-webview-browsers/",
+          "publishedOn": "2026-12-15T04:00:00.000Z",
+          "wordCount": 663,
+          "title": "用基於WebView的輕量瀏覽器節省Android手機儲存空間",
+          "imageUrl": "https://ivonblog.com/posts/foss-android-lightweight-webview-browsers/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/kantai-collection-sony-xperia-masochism/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "html.content-warning-locked {\n    overflow: hidden;\n  }\n\n  html:has(#content-warning-accepted:not(:target) + .content-warning-overlay) {\n    overflow: hidden;\n  }\n\n  .content-warning-close-target {\n    position: fixed;\n    width: 1px;\n    height: 1px;\n    opacity: 0;\n    pointer-events: none;\n  }\n\n  #content-warning-accepted:target + .content-warning-overlay {\n    display: none;\n  }\n\n  .content-warning-overlay {\n    position: fixed;\n    inset: 0;\n    z-index: 1000;\n    display: grid;\n    place-items: center;\n    padding: 1.25rem;\n    background: rgba(0, 0, 0, 0.68);\n    color: #333333;\n    overflow: auto;\n  }\n\n  .content-warning-dialog {\n    width: min(92vw, 520px);\n    padding: 1.35rem 1.25rem 1.25rem;\n    text-align: center;\n    background:\n    linear-gradient(180deg, #ffffff 0%, #eeeeee…",
+          "link": "https://ivonblog.com/posts/kantai-collection-sony-xperia-masochism/",
+          "publishedOn": "2026-12-15T03:00:00.000Z",
+          "wordCount": 1000,
+          "title": "艦隊收藏跟Sony手機一樣，是自虐的人在玩的",
+          "imageUrl": "https://ivonblog.com/posts/kantai-collection-sony-xperia-masochism/featured.webp"
+        },
         {
           "id": "https://ivonblog.com/posts/try-sony-xperia-1-viii-camera/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
@@ -529,16 +584,6 @@
           "wordCount": 1159,
           "title": "Ventoid：用手機製作Windows開機USB，Ventoy for Android版",
           "imageUrl": "https://ivonblog.com/posts/ventoid-android-app/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/open-ear-earbuds-bone-vs-air-conduction/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "開放式藍牙耳機是不是智商稅呢？\n我想先釐清一個問題。從外形來看，「骨傳導開放式耳機」與「氣傳導開放式耳機」是很容易搞混的兩種類型。\n同樣是免將耳機塞進耳道裡，就能聽到聲音。在接觸開放式藍牙耳機以前，我一直誤以為這類產品使用的就叫做骨傳導技術。但是我經過研究後才發現原理不同，是不同的東西，價格當然也差很多。",
-          "link": "https://ivonblog.com/posts/open-ear-earbuds-bone-vs-air-conduction/",
-          "publishedOn": "2026-11-15T10:00:00.000Z",
-          "wordCount": 843,
-          "title": "「骨傳導」與「氣傳導」開放式耳機是不一樣的東西",
-          "imageUrl": "https://ivonblog.com/posts/open-ear-earbuds-bone-vs-air-conduction/featured.webp"
         }
       ]
     },
@@ -591,6 +636,16 @@
       "siteUrl": "https://blog.codepen.io",
       "articles": [
         {
+          "id": "https://blog.codepen.io/?p=22074",
+          "author": "Chris Coyier",
+          "description": "Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]",
+          "link": "https://blog.codepen.io/2026/12/14/chris-corner-cross-medium-aesthetics/",
+          "publishedOn": "2026-12-14T18:00:56.000Z",
+          "wordCount": 1450,
+          "title": "Chris’ Corner: Cross-Medium Aesthetics",
+          "imageUrl": "https://blog.codepen.io/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-3.58.15-PM.png"
+        },
+        {
           "id": "https://blog.codepen.io/?p=22108",
           "author": "Chris Coyier",
           "description": "Chris chats with Bramus Van Damme on the Chrome Dev Relations team about creating this year’s CSS Wrapped. Of course there are loads of demos in CSS Wrapped showcasing all sorts of amazing things the web can do now, and Bramus has them on CodePen. His work keeping everything in sync how he needs was […]",
@@ -642,6 +697,16 @@
       "feedUrl": "https://blog.codepen.io/feed/",
       "siteUrl": "https://blog.codepen.io",
       "articles": [
+        {
+          "id": "https://blog.codepen.io/?p=22074",
+          "author": "Chris Coyier",
+          "description": "Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]",
+          "link": "https://blog.codepen.io/2026/12/14/chris-corner-cross-medium-aesthetics/",
+          "publishedOn": "2026-12-14T18:00:56.000Z",
+          "wordCount": 1450,
+          "title": "Chris’ Corner: Cross-Medium Aesthetics",
+          "imageUrl": "https://blog.codepen.io/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-3.58.15-PM.png"
+        },
         {
           "id": "https://blog.codepen.io/?p=22108",
           "author": "Chris Coyier",

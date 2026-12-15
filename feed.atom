@@ -2,10 +2,123 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T13:30:13.165Z</updated>
+    <updated>2026-12-15T19:11:35.490Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[frame-sizing]]></title>
+        <id>https://css-tricks.com/?page_id=399644</id>
+        <link href="https://css-tricks.com/almanac/properties/f/frame-sizing/"/>
+        <updated>2026-12-15T14:50:05.000Z</updated>
+        <summary type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.
+frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging Mobile Applications On Real Devices]]></title>
+        <id>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</id>
+        <link href="https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"/>
+        <updated>2026-12-15T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[用基於WebView的輕量瀏覽器節省Android手機儲存空間]]></title>
+        <id>https://ivonblog.com/posts/foss-android-lightweight-webview-browsers/</id>
+        <link href="https://ivonblog.com/posts/foss-android-lightweight-webview-browsers/"/>
+        <updated>2026-12-15T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[你想找不佔空間、容量小於10MB的瀏覽器App？可以試試「基於WebView」的瀏覽器。
+
+  
+
+Android手機都有內建「Android系統WebView」這個系統服務，套件名稱com.google.android.webview，也就是一個基於Chromium開發的瀏覽器引擎。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[艦隊收藏跟Sony手機一樣，是自虐的人在玩的]]></title>
+        <id>https://ivonblog.com/posts/kantai-collection-sony-xperia-masochism/</id>
+        <link href="https://ivonblog.com/posts/kantai-collection-sony-xperia-masochism/"/>
+        <updated>2026-12-15T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[html.content-warning-locked {
+    overflow: hidden;
+  }
+
+  html:has(#content-warning-accepted:not(:target) + .content-warning-overlay) {
+    overflow: hidden;
+  }
+
+  .content-warning-close-target {
+    position: fixed;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  #content-warning-accepted:target + .content-warning-overlay {
+    display: none;
+  }
+
+  .content-warning-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: 1.25rem;
+    background: rgba(0, 0, 0, 0.68);
+    color: #333333;
+    overflow: auto;
+  }
+
+  .content-warning-dialog {
+    width: min(92vw, 520px);
+    padding: 1.35rem 1.25rem 1.25rem;
+    text-align: center;
+    background:
+    linear-gradient(180deg, #ffffff 0%, #eeeeee…]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris’ Corner: Cross-Medium Aesthetics]]></title>
+        <id>https://blog.codepen.io/?p=22074</id>
+        <link href="https://blog.codepen.io/2026/12/14/chris-corner-cross-medium-aesthetics/"/>
+        <updated>2026-12-14T18:00:56.000Z</updated>
+        <summary type="html"><![CDATA[Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris’ Corner: Cross-Medium Aesthetics]]></title>
+        <id>https://blog.codepen.io/?p=22074</id>
+        <link href="https://blog.codepen.io/2026/12/14/chris-corner-cross-medium-aesthetics/"/>
+        <updated>2026-12-14T18:00:56.000Z</updated>
+        <summary type="html"><![CDATA[Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clarifying random() Cache]]></title>
+        <id>https://css-tricks.com/?p=398198</id>
+        <link href="https://css-tricks.com/css-random-cache/"/>
+        <updated>2026-12-14T14:48:55.000Z</updated>
+        <summary type="html"><![CDATA["Cache" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.
+Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Xperia 1 VIII拍照深入評測報告：跟舊機Xperia 1 III相比有什麼進步？]]></title>
         <id>https://ivonblog.com/posts/try-sony-xperia-1-viii-camera/</id>
@@ -712,18 +825,6 @@ When Everything Has Changed, What Do We Do Next? originally handwritten and publ
 Staggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Lee Meyer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「骨傳導」與「氣傳導」開放式耳機是不一樣的東西]]></title>
-        <id>https://ivonblog.com/posts/open-ear-earbuds-bone-vs-air-conduction/</id>
-        <link href="https://ivonblog.com/posts/open-ear-earbuds-bone-vs-air-conduction/"/>
-        <updated>2026-11-15T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[開放式藍牙耳機是不是智商稅呢？
-我想先釐清一個問題。從外形來看，「骨傳導開放式耳機」與「氣傳導開放式耳機」是很容易搞混的兩種類型。
-同樣是免將耳機塞進耳道裡，就能聽到聲音。在接觸開放式藍牙耳機以前，我一直誤以為這類產品使用的就叫做骨傳導技術。但是我經過研究後才發現原理不同，是不同的東西，價格當然也差很多。]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
 </feed>
