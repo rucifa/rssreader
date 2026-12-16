@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T19:11:35.490Z</updated>
+    <updated>2026-12-16T11:31:52.492Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -794,37 +794,6 @@ When Everything Has Changed, What Do We Do Next? originally handwritten and publ
         <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Andrew Chung)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chris’ Corner: Sourcemaps]]></title>
-        <id>https://blog.codepen.io/?p=21943</id>
-        <link href="https://blog.codepen.io/2026/11/16/chris-corner-sourcemaps/"/>
-        <updated>2026-11-16T16:52:41.000Z</updated>
-        <summary type="html"><![CDATA[Sourcemaps aren’t new, but they’re still fascinating. Neciu Dan recently wrote a good overview article. The CSS and JavaScript we write are likely processed before they become the CSS and JavaScript sent over the internet to a browser. An obvious one is that you might author TypeScript, which is then processed into JavaScript, then bundled, […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chris’ Corner: Sourcemaps]]></title>
-        <id>https://blog.codepen.io/?p=21943</id>
-        <link href="https://blog.codepen.io/2026/11/16/chris-corner-sourcemaps/"/>
-        <updated>2026-11-16T16:52:41.000Z</updated>
-        <summary type="html"><![CDATA[Sourcemaps aren’t new, but they’re still fascinating. Neciu Dan recently wrote a good overview article. The CSS and JavaScript we write are likely processed before they become the CSS and JavaScript sent over the internet to a browser. An obvious one is that you might author TypeScript, which is then processed into JavaScript, then bundled, […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Staggering Scroll-Driven Animations with animation-range-start]]></title>
-        <id>https://css-tricks.com/?p=395816</id>
-        <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
-        <updated>2026-11-16T16:47:05.000Z</updated>
-        <summary type="html"><![CDATA[Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.
-Staggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Lee Meyer</name>
         </author>
     </entry>
 </feed>
