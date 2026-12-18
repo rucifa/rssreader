@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T05:25:53.780Z</updated>
+    <updated>2026-12-18T04:51:41.095Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
+        <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
+        <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Remixable Scrollytelling With Animation Timelines]]></title>
         <id>https://css-tricks.com/?p=398716</id>
@@ -774,17 +784,6 @@ scroll-state() originally handwritten and published with love on CSS-Tricks. You
 在Android手機，可以透過Ventoid製作Linux或Windows的隨身碟USB，接著再插到電腦，進入UEFI界面開機。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When Everything Has Changed, What Do We Do Next?]]></title>
-        <id>https://css-tricks.com/?p=398054</id>
-        <link href="https://css-tricks.com/when-everything-has-changed/"/>
-        <updated>2026-11-18T14:55:21.000Z</updated>
-        <summary type="html"><![CDATA[It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …
-When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Bell</name>
         </author>
     </entry>
 </feed>
