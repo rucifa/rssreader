@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T04:51:41.095Z</updated>
+    <updated>2026-12-19T04:43:11.294Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[愛沙尼亞政府的 DDoS 攻擊解決方法，攻擊暴增 10 倍影響反降到 12%]]></title>
+        <id>https://www.chirue.com/?p=16527</id>
+        <link href="https://www.chirue.com/ddos-attack-solution-estonia/"/>
+        <updated>2026-12-18T08:30:10.000Z</updated>
+        <summary type="html"><![CDATA[愛沙尼亞和台灣都是小國，而且高度數位化，最重要的共通點是，我們都長期面對強大鄰國的網路威脅。愛沙尼亞曾被蘇聯佔 […]]]></summary>
+        <author>
+            <name>Susan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[約翰·佩里·巴洛《網際網路獨立宣言》 正體中文版]]></title>
+        <id>https://ivonblog.com/posts/a-declaration-of-the-independence-of-cyberspace/</id>
+        <link href="https://ivonblog.com/posts/a-declaration-of-the-independence-of-cyberspace/"/>
+        <updated>2026-12-17T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[“A Declaration of the Independence of Cyberspace”, John Perry Barlow, 1996
+
+  約翰·佩里·巴洛，1947 ~ 2018。美國詩人、EFF創始人。來源：維基百科
+
+
+中文版
+    
+
+    
+    
+        #
+    
+    
+
+本文翻譯轉載自：约翰·P. 巴洛：网络/赛博空间独立宣言 - 智识@IdeoBook™]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
         <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
@@ -760,28 +794,6 @@ Android的安全，是否一定要以安裝自由為代價？
 
 在Threads看到有修手機的抱怨Android手機很不安全，因為能安裝任意APK，導致長輩用戶容易裝到一堆廣告APP，可能還包含詐騙與病毒，讓他處理的時候煩不勝煩。更可怕的是像三星、小米這種大品牌的手機系統本身就有廣告，容易看到誤導性廣告，就下載了假的防毒軟體APK。
 而且Android要禁止安裝第三方APK也就一個開關，受害者很容易就被「社交工程」誘導關掉，根本防君子不防小人。]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[scroll-state()]]></title>
-        <id>https://css-tricks.com/?page_id=397984</id>
-        <link href="https://css-tricks.com/almanac/functions/s/scroll-state/"/>
-        <updated>2026-11-19T14:57:54.000Z</updated>
-        <summary type="html"><![CDATA[The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.
-scroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>John Rhea</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ventoid：用手機製作Windows開機USB，Ventoy for Android版]]></title>
-        <id>https://ivonblog.com/posts/ventoid-android-app/</id>
-        <link href="https://ivonblog.com/posts/ventoid-android-app/"/>
-        <updated>2026-11-19T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA[如何使用手機製作Windows開機USB？如果電腦壞掉，身邊沒有第二臺電腦，臨時需要製作開機碟的用戶來說怎麼辦呢。
-在Android手機，可以透過Ventoid製作Linux或Windows的隨身碟USB，接著再插到電腦，進入UEFI界面開機。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>

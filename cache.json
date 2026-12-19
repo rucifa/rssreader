@@ -220,16 +220,6 @@
           "wordCount": 2484,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=397984",
-          "author": "John Rhea",
-          "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-          "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3935,
-          "title": "scroll-state()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -350,6 +340,16 @@
       "feedUrl": "https://ivonblog.com/index.xml",
       "siteUrl": "https://ivonblog.com/",
       "articles": [
+        {
+          "id": "https://ivonblog.com/posts/a-declaration-of-the-independence-of-cyberspace/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "“A Declaration of the Independence of Cyberspace”, John Perry Barlow, 1996\n\n  約翰·佩里·巴洛，1947 ~ 2018。美國詩人、EFF創始人。來源：維基百科\n\n\n中文版\n    \n\n    \n    \n        #\n    \n    \n\n本文翻譯轉載自：约翰·P. 巴洛：网络/赛博空间独立宣言 - 智识@IdeoBook™",
+          "link": "https://ivonblog.com/posts/a-declaration-of-the-independence-of-cyberspace/",
+          "publishedOn": "2026-12-17T17:00:00.000Z",
+          "wordCount": 1866,
+          "title": "約翰·佩里·巴洛《網際網路獨立宣言》 正體中文版",
+          "imageUrl": "https://ivonblog.com/posts/a-declaration-of-the-independence-of-cyberspace/featured.png"
+        },
         {
           "id": "https://ivonblog.com/posts/foss-android-lightweight-webview-browsers/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
@@ -549,16 +549,6 @@
           "wordCount": 857,
           "title": "Android不安全？禁止安裝APK能否不依賴Google達成呢？",
           "imageUrl": "https://ivonblog.com/posts/android-block-sideloading-without-google/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/ventoid-android-app/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "如何使用手機製作Windows開機USB？如果電腦壞掉，身邊沒有第二臺電腦，臨時需要製作開機碟的用戶來說怎麼辦呢。\n在Android手機，可以透過Ventoid製作Linux或Windows的隨身碟USB，接著再插到電腦，進入UEFI界面開機。",
-          "link": "https://ivonblog.com/posts/ventoid-android-app/",
-          "publishedOn": "2026-11-19T01:00:00.000Z",
-          "wordCount": 1159,
-          "title": "Ventoid：用手機製作Windows開機USB，Ventoy for Android版",
-          "imageUrl": "https://ivonblog.com/posts/ventoid-android-app/featured.webp"
         }
       ]
     },
@@ -573,6 +563,16 @@
       "feedUrl": "https://www.chirue.com/feed/",
       "siteUrl": "https://www.chirue.com",
       "articles": [
+        {
+          "id": "https://www.chirue.com/?p=16527",
+          "author": "Susan",
+          "description": "愛沙尼亞和台灣都是小國，而且高度數位化，最重要的共通點是，我們都長期面對強大鄰國的網路威脅。愛沙尼亞曾被蘇聯佔 […]",
+          "link": "https://www.chirue.com/ddos-attack-solution-estonia/",
+          "publishedOn": "2026-12-18T08:30:10.000Z",
+          "wordCount": 2274,
+          "title": "愛沙尼亞政府的 DDoS 攻擊解決方法，攻擊暴增 10 倍影響反降到 12%",
+          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/shine-6.jpg"
+        },
         {
           "id": "https://www.chirue.com/?p=16440",
           "author": "Fany",
