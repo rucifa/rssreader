@@ -341,6 +341,16 @@
       "siteUrl": "https://ivonblog.com/",
       "articles": [
         {
+          "id": "https://ivonblog.com/blogroll/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "部落滾，這是個類似友站連結/友情鏈結的頁面，蒐羅我覺得有趣的個人網站與部落格，加上一點個人印象，與各位分享，體驗網際網路資訊共享、互相幫助的樂趣。這個頁面每次載入的時候都是隨機排序的喔！",
+          "link": "https://ivonblog.com/blogroll/",
+          "publishedOn": "2026-12-19T16:00:00.000Z",
+          "wordCount": 890,
+          "title": "部落滾",
+          "imageUrl": null
+        },
+        {
           "id": "https://ivonblog.com/posts/a-declaration-of-the-independence-of-cyberspace/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
           "description": "“A Declaration of the Independence of Cyberspace”, John Perry Barlow, 1996\n\n  約翰·佩里·巴洛，1947 ~ 2018。美國詩人、EFF創始人。來源：維基百科\n\n\n中文版\n    \n\n    \n    \n        #\n    \n    \n\n本文翻譯轉載自：约翰·P. 巴洛：网络/赛博空间独立宣言 - 智识@IdeoBook™",
@@ -539,16 +549,6 @@
           "wordCount": 1190,
           "title": "參加Sony Xperia TW手機攝影賞得到兩次獎品",
           "imageUrl": "https://ivonblog.com/posts/earned-sony-xperia-tw-photography-rewards/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/android-block-sideloading-without-google/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "Android手機真的比較不安全嗎？\n給長輩用的手機果然不該開放任意安裝APK嗎？\n但Google真的放任詐騙APK橫行沒在做事嗎？\nAndroid的安全，是否一定要以安裝自由為代價？\n\n  \n\n在Threads看到有修手機的抱怨Android手機很不安全，因為能安裝任意APK，導致長輩用戶容易裝到一堆廣告APP，可能還包含詐騙與病毒，讓他處理的時候煩不勝煩。更可怕的是像三星、小米這種大品牌的手機系統本身就有廣告，容易看到誤導性廣告，就下載了假的防毒軟體APK。\n而且Android要禁止安裝第三方APK也就一個開關，受害者很容易就被「社交工程」誘導關掉，根本防君子不防小人。",
-          "link": "https://ivonblog.com/posts/android-block-sideloading-without-google/",
-          "publishedOn": "2026-11-19T17:00:00.000Z",
-          "wordCount": 857,
-          "title": "Android不安全？禁止安裝APK能否不依賴Google達成呢？",
-          "imageUrl": "https://ivonblog.com/posts/android-block-sideloading-without-google/featured.webp"
         }
       ]
     },
