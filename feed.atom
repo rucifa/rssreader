@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T04:31:35.541Z</updated>
+    <updated>2026-12-21T04:58:02.877Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -776,18 +776,6 @@ Dev Material Archive originally handwritten and published with love on CSS-Trick
 沒得的話就當作順便分享照片吧。似乎是這個活動的緣故，Facebook社團的索粉都很熱烈上傳自己拍的照片，證明Xperia在精心操作下也能拍出好照片。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
-        <id>https://css-tricks.com/?p=397535</id>
-        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
-        <updated>2026-11-20T15:03:47.000Z</updated>
-        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
-The book draws …
-Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
 </feed>
