@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T04:58:02.877Z</updated>
+    <updated>2026-12-22T06:15:40.268Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Chris’ Corner: CodePen’s 2026]]></title>
+        <id>https://blog.codepen.io/?p=22118</id>
+        <link href="https://blog.codepen.io/2026/12/21/chris-corner-codepens-2026/"/>
+        <updated>2026-12-21T15:55:28.000Z</updated>
+        <summary type="html"><![CDATA[We haven’t blasted it out too much yet, but: CodePen has an MCP. It’s our hosted server, so integrating it into whatever AI agent tool you use is pretty easy. When I’m adding a new MCP for any service, sometimes I’m lazy and I just point my agent at a URL like the one above […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris’ Corner: CodePen’s 2026]]></title>
+        <id>https://blog.codepen.io/?p=22118</id>
+        <link href="https://blog.codepen.io/2026/12/21/chris-corner-codepens-2026/"/>
+        <updated>2026-12-21T15:55:28.000Z</updated>
+        <summary type="html"><![CDATA[We haven’t blasted it out too much yet, but: CodePen has an MCP. It’s our hosted server, so integrating it into whatever AI agent tool you use is pretty easy. When I’m adding a new MCP for any service, sometimes I’m lazy and I just point my agent at a URL like the one above […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[買動漫周邊的心態，我向來以實用為重，連人物公仔也不例外]]></title>
+        <id>https://ivonblog.com/posts/practical-anime-merch-collecting/</id>
+        <link href="https://ivonblog.com/posts/practical-anime-merch-collecting/"/>
+        <updated>2026-12-21T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[買動漫周邊的心態是什麼呢？覺得一個角色好婆喔，就什麼都買嗎？還是只買實用的產品？買喜歡的東西必須追求實際意義嗎？
+講個有爭議性的做法：我只買實用的動漫周邊。我會戰術性的做抉擇，不在家裡製造無用的垃圾，包括人物公仔（塑膠模型）。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[部落滾]]></title>
         <id>https://ivonblog.com/blogroll/</id>
@@ -763,17 +794,6 @@ Dev Material Archive originally handwritten and published with love on CSS-Trick
         <summary type="html"><![CDATA[本文介紹Linux系統幾個免費的「Android模擬器」解決方案，讓您在Linux系統跑Android APP、玩手遊。
 
   在Gentoo Linux的KDE Plasma桌面用Android-x86虛擬機玩FGO]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[參加Sony Xperia TW手機攝影賞得到兩次獎品]]></title>
-        <id>https://ivonblog.com/posts/earned-sony-xperia-tw-photography-rewards/</id>
-        <link href="https://ivonblog.com/posts/earned-sony-xperia-tw-photography-rewards/"/>
-        <updated>2026-11-21T17:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Sony臺灣分公司每個月都會舉辦Xperia攝影比賽徵件，參考Sony - Xperia Taiwan的動態。只要加入Facebook官方社團並依照指示寫hastag就有機會得獎。
-沒得的話就當作順便分享照片吧。似乎是這個活動的緣故，Facebook社團的索粉都很熱烈上傳自己拍的照片，證明Xperia在精心操作下也能拍出好照片。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>

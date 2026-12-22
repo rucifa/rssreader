@@ -331,6 +331,16 @@
       "siteUrl": "https://ivonblog.com/",
       "articles": [
         {
+          "id": "https://ivonblog.com/posts/practical-anime-merch-collecting/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "買動漫周邊的心態是什麼呢？覺得一個角色好婆喔，就什麼都買嗎？還是只買實用的產品？買喜歡的東西必須追求實際意義嗎？\n講個有爭議性的做法：我只買實用的動漫周邊。我會戰術性的做抉擇，不在家裡製造無用的垃圾，包括人物公仔（塑膠模型）。",
+          "link": "https://ivonblog.com/posts/practical-anime-merch-collecting/",
+          "publishedOn": "2026-12-21T10:00:00.000Z",
+          "wordCount": 666,
+          "title": "買動漫周邊的心態，我向來以實用為重，連人物公仔也不例外",
+          "imageUrl": "https://ivonblog.com/posts/practical-anime-merch-collecting/featured.webp"
+        },
+        {
           "id": "https://ivonblog.com/blogroll/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
           "description": "部落滾，這是個類似友站連結/友情鏈結的頁面，蒐羅我覺得有趣的個人網站與部落格，加上一點個人印象，與各位分享，體驗網際網路資訊共享、互相幫助的樂趣。這個頁面每次載入的時候都是隨機排序的喔！",
@@ -529,16 +539,6 @@
           "wordCount": 1308,
           "title": "想在電腦跑Android APP？介紹幾個Linux系統「Android手遊模擬器」的解決方案",
           "imageUrl": "https://ivonblog.com/posts/android-emulators-for-linux/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/earned-sony-xperia-tw-photography-rewards/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "Sony臺灣分公司每個月都會舉辦Xperia攝影比賽徵件，參考Sony - Xperia Taiwan的動態。只要加入Facebook官方社團並依照指示寫hastag就有機會得獎。\n沒得的話就當作順便分享照片吧。似乎是這個活動的緣故，Facebook社團的索粉都很熱烈上傳自己拍的照片，證明Xperia在精心操作下也能拍出好照片。",
-          "link": "https://ivonblog.com/posts/earned-sony-xperia-tw-photography-rewards/",
-          "publishedOn": "2026-11-21T17:00:00.000Z",
-          "wordCount": 1190,
-          "title": "參加Sony Xperia TW手機攝影賞得到兩次獎品",
-          "imageUrl": "https://ivonblog.com/posts/earned-sony-xperia-tw-photography-rewards/featured.webp"
         }
       ]
     },
@@ -601,6 +601,16 @@
       "siteUrl": "https://blog.codepen.io",
       "articles": [
         {
+          "id": "https://blog.codepen.io/?p=22118",
+          "author": "Chris Coyier",
+          "description": "We haven’t blasted it out too much yet, but: CodePen has an MCP. It’s our hosted server, so integrating it into whatever AI agent tool you use is pretty easy. When I’m adding a new MCP for any service, sometimes I’m lazy and I just point my agent at a URL like the one above […]",
+          "link": "https://blog.codepen.io/2026/12/21/chris-corner-codepens-2026/",
+          "publishedOn": "2026-12-21T15:55:28.000Z",
+          "wordCount": 1217,
+          "title": "Chris’ Corner: CodePen’s 2026",
+          "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJDb2RlUGVuIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjY3NDE2NDI2fQ.clku8qpZ2_01G0Gomh4as8CkCE6OSZex6n-9dqRybpgMQ"
+        },
+        {
           "id": "https://blog.codepen.io/?p=22074",
           "author": "Chris Coyier",
           "description": "Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]",
@@ -652,6 +662,16 @@
       "feedUrl": "https://blog.codepen.io/feed/",
       "siteUrl": "https://blog.codepen.io",
       "articles": [
+        {
+          "id": "https://blog.codepen.io/?p=22118",
+          "author": "Chris Coyier",
+          "description": "We haven’t blasted it out too much yet, but: CodePen has an MCP. It’s our hosted server, so integrating it into whatever AI agent tool you use is pretty easy. When I’m adding a new MCP for any service, sometimes I’m lazy and I just point my agent at a URL like the one above […]",
+          "link": "https://blog.codepen.io/2026/12/21/chris-corner-codepens-2026/",
+          "publishedOn": "2026-12-21T15:55:28.000Z",
+          "wordCount": 1217,
+          "title": "Chris’ Corner: CodePen’s 2026",
+          "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJDb2RlUGVuIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjY3NDE2NDI2fQ.clku8qpZ2_01G0Gomh4as8CkCE6OSZex6n-9dqRybpgMQ"
+        },
         {
           "id": "https://blog.codepen.io/?p=22074",
           "author": "Chris Coyier",
