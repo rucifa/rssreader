@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T06:15:40.268Z</updated>
+    <updated>2026-12-23T05:37:24.761Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[What’s !important Newsletter #24]]></title>
+        <id>https://css-tricks.com/?post_type=newsletters&amp;p=399925</id>
+        <link href="https://css-tricks.com/newsletter/whats-important-24/"/>
+        <updated>2026-12-22T15:29:10.000Z</updated>
+        <summary type="html"><![CDATA[This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!
+What’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing AI Recommendations Users Can Own]]></title>
+        <id>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</id>
+        <link href="https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Victor Yocco)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Chris’ Corner: CodePen’s 2026]]></title>
         <id>https://blog.codepen.io/?p=22118</id>
@@ -730,72 +751,6 @@ Ika是日語花枝的意思。我看乾脆叫它花枝模擬器吧。好笑的�
 What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chris’ Corner: Opining on CSS]]></title>
-        <id>https://blog.codepen.io/?p=21988</id>
-        <link href="https://blog.codepen.io/2026/11/23/chris-corner-opining-on-css/"/>
-        <updated>2026-11-23T16:33:24.000Z</updated>
-        <summary type="html"><![CDATA[It was fun to read Julia Evans’ journey to just writing CSS again, from originally using Tailwind. It’s a very personal journey with personal reasons, and I like the realness of that. Like Julia never really used a build system, which is, dare I say, kind of the point of Tailwind. Without it, instead of […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chris’ Corner: Opining on CSS]]></title>
-        <id>https://blog.codepen.io/?p=21988</id>
-        <link href="https://blog.codepen.io/2026/11/23/chris-corner-opining-on-css/"/>
-        <updated>2026-11-23T16:33:24.000Z</updated>
-        <summary type="html"><![CDATA[It was fun to read Julia Evans’ journey to just writing CSS again, from originally using Tailwind. It’s a very personal journey with personal reasons, and I like the realness of that. Like Julia never really used a build system, which is, dare I say, kind of the point of Tailwind. Without it, instead of […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Fallbacks for a Robust Front-End]]></title>
-        <id>https://css-tricks.com/?p=396490</id>
-        <link href="https://css-tricks.com/using-frontend-fallbacks/"/>
-        <updated>2026-11-23T14:21:44.000Z</updated>
-        <summary type="html"><![CDATA[It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.
-Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Steve Frenzel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dev Material Archive]]></title>
-        <id>https://css-tricks.com/?p=398239</id>
-        <link href="https://css-tricks.com/dev-material-archive/"/>
-        <updated>2026-11-23T14:18:50.000Z</updated>
-        <summary type="html"><![CDATA[A new resource resurrecting lost web-dev articles and posts:
-This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to 
-…
-Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[《刃牙》範馬勇次郎衣架的妙用]]></title>
-        <id>https://ivonblog.com/posts/grandista-baki-hanma-yujiro-hanger/</id>
-        <link href="https://ivonblog.com/posts/grandista-baki-hanma-yujiro-hanger/"/>
-        <updated>2026-11-23T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[缺sann-á-king（曬衣架）嗎？本篇開箱，讓 範馬勇次郎 衣架發揮妙用…上面可以掛任何東西，包括讓其他模型做上去當蹺蹺板，順帶一提Fumo的鈴仙的耳朵折起來也能當掛鉤使用www]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[想在電腦跑Android APP？介紹幾個Linux系統「Android手遊模擬器」的解決方案]]></title>
-        <id>https://ivonblog.com/posts/android-emulators-for-linux/</id>
-        <link href="https://ivonblog.com/posts/android-emulators-for-linux/"/>
-        <updated>2026-11-23T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[本文介紹Linux系統幾個免費的「Android模擬器」解決方案，讓您在Linux系統跑Android APP、玩手遊。
-
-  在Gentoo Linux的KDE Plasma桌面用Android-x86虛擬機玩FGO]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
 </feed>
