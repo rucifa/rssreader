@@ -190,16 +190,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
-        },
-        {
-          "id": "https://css-tricks.com/?post_type=newsletters&p=398637",
-          "author": "Geoff Graham",
-          "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/newsletter/whats-important-22/",
-          "publishedOn": "2026-11-23T19:33:31.000Z",
-          "wordCount": 2636,
-          "title": "What’s !important Newsletter #22",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
         }
       ]
     },
@@ -494,36 +484,6 @@
           "wordCount": 672,
           "title": "自由帶來焦慮的暈眩：談Linux系統爲何會讓人覺得難用",
           "imageUrl": "https://ivonblog.com/posts/linux-anxiety-is-the-dizziness-of-freedom/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/ika-android-emulator/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "這是一款適用於Linux的Android模擬器，叫做イカ，由DesktopECHO開發。\n\nIka是日語花枝的意思。我看乾脆叫它花枝模擬器吧。好笑的是開發者是想取名為墨魚的日文，但是被Google翻譯誤導了zzzz",
-          "link": "https://ivonblog.com/posts/ika-android-emulator/",
-          "publishedOn": "2026-11-24T15:00:00.000Z",
-          "wordCount": 1195,
-          "title": "Ika：適用Linux的Android模擬器，讓你安裝APK，支援GPU加速",
-          "imageUrl": "https://ivonblog.com/posts/ika-android-emulator/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/andarium-ios-app/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "Google工程師imxieyi製作了能在iPhone跑Android系統的APP「Andarium」。開源免費無廣告。\n\n這個技術跟基於QEMU的UTM不太一樣，是透過原生編譯為arm64架構的User Mode Linux Kernel來執行Linux系統的，作者把它命名為Kernarium。並由此延伸出了能跑Android的Andarium，",
-          "link": "https://ivonblog.com/posts/andarium-ios-app/",
-          "publishedOn": "2026-11-24T08:00:00.000Z",
-          "wordCount": 1185,
-          "title": "用Andarium模擬器在iPhone & iPad安裝APK，免越獄",
-          "imageUrl": "https://ivonblog.com/posts/andarium-ios-app/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/ladybird-browser/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "Ladybird Browser (瓢蟲瀏覽器) 是一款從頭寫起的瀏覽器。\n\n  \n\n\n1. 簡介\n    \n\n    \n    \n        #\n    \n    \n\n這可是用Rust + C++從頭寫起的瀏覽器呢，不基於Chromium也不使用Gecko更不是WebKit，與現有的瀏覽器擴充都不相容。",
-          "link": "https://ivonblog.com/posts/ladybird-browser/",
-          "publishedOn": "2026-11-23T22:00:00.000Z",
-          "wordCount": 1185,
-          "title": "如何安裝Ladybird，體驗獨立開發的全新瀏覽器（Linux / macOS / Windows）",
-          "imageUrl": "https://ivonblog.com/posts/ladybird-browser/featured.webp"
         }
       ]
     },
