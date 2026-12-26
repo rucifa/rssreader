@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T05:29:42.038Z</updated>
+    <updated>2026-12-26T05:26:01.157Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[刷機不Root，Root不刷機：Android刷機後一定要取得Root權限嗎？]]></title>
+        <id>https://ivonblog.com/posts/android-custom-rom-without-root/</id>
+        <link href="https://ivonblog.com/posts/android-custom-rom-without-root/"/>
+        <updated>2026-12-25T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[你會在Android手機安裝第三方ROM但不Root的嗎？
+我有兩台跑LineageOS的Sony手機，一臺是不得不Root，一臺是不Root也沒差。那麼，Root在刷機後真的有必要嗎？
+1. 我們不一樣
+    
+
+    
+    
+        #
+    
+    
+
+其實「Root」跟「刷機」是不同的事情，前者僅是取得最高權限，後者是把你整個系統都換掉，刷機不見得要Root，反之亦然。不過常常兩件事會一起做呢。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[別人並不在乎你的感受是什麼，講重點]]></title>
+        <id>https://ivonblog.com/posts/not-everything-is-about-getting-to-the-point/</id>
+        <link href="https://ivonblog.com/posts/not-everything-is-about-getting-to-the-point/"/>
+        <updated>2026-12-25T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[我覺得越是習慣解決問題的人，越是無法容納脈絡型敘事吧。例如主管和教授這類人物。
+P.S. 這是我的BlogBlog 同樂會 - 2026 年 12 月的投稿文章。本月主題是「人際關係與頻率」，由龍女主持。如果你有自己的部落格，歡迎一起來參加！
+這幾年，我在溝通的時候被形塑為，直接點出問題在哪裡，解決方案是哪些，有可行的機率為多少。可以就做，不行就換其他方案。就這樣，沒額外訊息。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[What’s !important Newsletter #24]]></title>
         <id>https://css-tricks.com/?post_type=newsletters&amp;p=399925</id>
@@ -659,16 +692,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cloudflare One 統一納管雲地邊界，取代傳統防火牆與 VPN]]></title>
-        <id>https://www.chirue.com/?p=16387</id>
-        <link href="https://www.chirue.com/cloudflare-one-replace-firewall-vpn/"/>
-        <updated>2026-11-26T02:06:08.000Z</updated>
-        <summary type="html"><![CDATA[混合雲架構普及 傳統網路邊界正在消失 不論企業或政府機關，目前多數都已走向混合雲環境，企業多以雲端為主要運算環 […]]]></summary>
-        <author>
-            <name>Susan</name>
         </author>
     </entry>
 </feed>

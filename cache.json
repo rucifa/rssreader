@@ -296,6 +296,26 @@
       "siteUrl": "https://ivonblog.com/",
       "articles": [
         {
+          "id": "https://ivonblog.com/posts/android-custom-rom-without-root/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "你會在Android手機安裝第三方ROM但不Root的嗎？\n我有兩台跑LineageOS的Sony手機，一臺是不得不Root，一臺是不Root也沒差。那麼，Root在刷機後真的有必要嗎？\n1. 我們不一樣\n    \n\n    \n    \n        #\n    \n    \n\n其實「Root」跟「刷機」是不同的事情，前者僅是取得最高權限，後者是把你整個系統都換掉，刷機不見得要Root，反之亦然。不過常常兩件事會一起做呢。",
+          "link": "https://ivonblog.com/posts/android-custom-rom-without-root/",
+          "publishedOn": "2026-12-25T17:00:00.000Z",
+          "wordCount": 1003,
+          "title": "刷機不Root，Root不刷機：Android刷機後一定要取得Root權限嗎？",
+          "imageUrl": "https://ivonblog.com/posts/android-custom-rom-without-root/featured.webp"
+        },
+        {
+          "id": "https://ivonblog.com/posts/not-everything-is-about-getting-to-the-point/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "我覺得越是習慣解決問題的人，越是無法容納脈絡型敘事吧。例如主管和教授這類人物。\nP.S. 這是我的BlogBlog 同樂會 - 2026 年 12 月的投稿文章。本月主題是「人際關係與頻率」，由龍女主持。如果你有自己的部落格，歡迎一起來參加！\n這幾年，我在溝通的時候被形塑為，直接點出問題在哪裡，解決方案是哪些，有可行的機率為多少。可以就做，不行就換其他方案。就這樣，沒額外訊息。",
+          "link": "https://ivonblog.com/posts/not-everything-is-about-getting-to-the-point/",
+          "publishedOn": "2026-12-25T12:00:00.000Z",
+          "wordCount": 660,
+          "title": "別人並不在乎你的感受是什麼，講重點",
+          "imageUrl": "https://ivonblog.com/posts/not-everything-is-about-getting-to-the-point/featured.webp"
+        },
+        {
           "id": "https://ivonblog.com/posts/practical-anime-merch-collecting/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
           "description": "買動漫周邊的心態是什麼呢？覺得一個角色好婆喔，就什麼都買嗎？還是只買實用的產品？買喜歡的東西必須追求實際意義嗎？\n講個有爭議性的做法：我只買實用的動漫周邊。我會戰術性的做抉擇，不在家裡製造無用的垃圾，包括人物公仔（塑膠模型）。",
@@ -497,16 +517,6 @@
           "wordCount": 2129,
           "title": "Proxmox VE 9.3 更新正式發布：八大強化重點一次看懂",
           "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/proxmox-ve-9-3-main-visual.jpg"
-        },
-        {
-          "id": "https://www.chirue.com/?p=16387",
-          "author": "Susan",
-          "description": "混合雲架構普及 傳統網路邊界正在消失 不論企業或政府機關，目前多數都已走向混合雲環境，企業多以雲端為主要運算環 […]",
-          "link": "https://www.chirue.com/cloudflare-one-replace-firewall-vpn/",
-          "publishedOn": "2026-11-26T02:06:08.000Z",
-          "wordCount": 2230,
-          "title": "Cloudflare One 統一納管雲地邊界，取代傳統防火牆與 VPN",
-          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/11/cloudflare-one-hybrid-cloud-edge-1024x687.jpg"
         }
       ]
     },
