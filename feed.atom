@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-27T05:13:00.514Z</updated>
+    <updated>2026-12-28T05:43:53.117Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -37,6 +37,16 @@ P.S. 這是我的BlogBlog 同樂會 - 2026 年 12 月的投稿文章。本月主
 這幾年，我在溝通的時候被形塑為，直接點出問題在哪裡，解決方案是哪些，有可行的機率為多少。可以就做，不行就換其他方案。就這樣，沒額外訊息。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare WAF 導入 3 階段，打造 AI 時代的網站防護]]></title>
+        <id>https://uat.chirue.com/?p=16555</id>
+        <link href="https://uat.chirue.com/cloudflare-waf-deployment/"/>
+        <updated>2026-12-24T08:20:09.000Z</updated>
+        <summary type="html"><![CDATA[Cloudflare WAF 是雲端的應用程式防火牆，可以在攻擊到達網站主機之前先攔截。但導入 Cloudfl […]]]></summary>
+        <author>
+            <name>Susan</name>
         </author>
     </entry>
     <entry>
@@ -99,6 +109,16 @@ What’s !important Newsletter #24 originally handwritten and published with lov
         <summary type="html"><![CDATA[部落滾，這是個類似友站連結/友情鏈結的頁面，蒐羅我覺得有趣的個人網站與部落格，加上一點個人印象，與各位分享，體驗網際網路資訊共享、互相幫助的樂趣。這個頁面每次載入的時候都是隨機排序的喔！]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[愛沙尼亞導入 Cloudflare 解決 DDoS 攻擊 攻擊影響從 59% 降到 12%]]></title>
+        <id>https://uat.chirue.com/?p=16527</id>
+        <link href="https://uat.chirue.com/ddos-attack-solution-estonia/"/>
+        <updated>2026-12-18T08:30:10.000Z</updated>
+        <summary type="html"><![CDATA[愛沙尼亞政府服務高度數位化，且長期面對強大鄰國的網路威脅。愛沙尼亞曾被蘇聯佔領近 50 年，獨立後積極親近西方 […]]]></summary>
+        <author>
+            <name>Susan</name>
         </author>
     </entry>
     <entry>
@@ -502,6 +522,16 @@ What’s !important Newsletter #23 originally handwritten and published with lov
     </entry>
     <entry>
         <title type="html"><![CDATA[Proxmox Datacenter Manager 1.2 正式發布：十大強化重點一次看懂]]></title>
+        <id>https://uat.chirue.com/?p=16440</id>
+        <link href="https://uat.chirue.com/proxmox-datacenter-manager-1-2/"/>
+        <updated>2026-12-08T07:13:21.000Z</updated>
+        <summary type="html"><![CDATA[Proxmox Datacenter Manager 1.2（簡稱 PDM 1.2）於 2026 年 12 月 […]]]></summary>
+        <author>
+            <name>Fany</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proxmox Datacenter Manager 1.2 正式發布：十大強化重點一次看懂]]></title>
         <id>https://www.chirue.com/?p=16440</id>
         <link href="https://www.chirue.com/proxmox-datacenter-manager-1-2/"/>
         <updated>2026-12-08T07:13:21.000Z</updated>
@@ -530,6 +560,16 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
 先說，我沒有要停止寫blog。因為有太多東西在Facebook等主流社群媒體發出來會被祖，例如我跟Arch Linux娘的調教日記，還有無修CG的Galgame心得文，所以一些東西還是會在blog更新。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proxmox VE 9.3 更新正式發布：八大強化重點一次看懂]]></title>
+        <id>https://uat.chirue.com/?p=16427</id>
+        <link href="https://uat.chirue.com/proxmox-ve-9-3-new-features/"/>
+        <updated>2026-12-07T02:32:54.000Z</updated>
+        <summary type="html"><![CDATA[Proxmox Virtual Environment 9.3（Proxmox VE 9.3，簡稱 PVE 9 […]]]></summary>
+        <author>
+            <name>Fany</name>
         </author>
     </entry>
     <entry>
@@ -681,17 +721,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
 現況就是，GNU/Linux生態系統的自由度，帶來的副作用就是容易讓人感到混亂與無序。至少相比Windows和macOS有一個相對標準的產品設計而言，Linux的標準太破碎了。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
-        <id>https://css-tricks.com/?p=398761</id>
-        <link href="https://css-tricks.com/using-light-dark-without-getting-caught-out/"/>
-        <updated>2026-11-27T16:01:31.000Z</updated>
-        <summary type="html"><![CDATA[I honestly hadn't thought about "getting caught" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.
-Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
 </feed>

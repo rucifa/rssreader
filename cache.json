@@ -150,16 +150,6 @@
           "wordCount": 3084,
           "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398761",
-          "author": "Geoff Graham",
-          "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-          "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2448,
-          "title": "Using light-dark() without getting caught out",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         }
       ]
     },
@@ -486,8 +476,28 @@
     {
       "title": "齊瑞科技",
       "feedUrl": "https://www.chirue.com/feed/",
-      "siteUrl": "https://www.chirue.com",
+      "siteUrl": "https://uat.chirue.com",
       "articles": [
+        {
+          "id": "https://uat.chirue.com/?p=16555",
+          "author": "Susan",
+          "description": "Cloudflare WAF 是雲端的應用程式防火牆，可以在攻擊到達網站主機之前先攔截。但導入 Cloudfl […]",
+          "link": "https://uat.chirue.com/cloudflare-waf-deployment/",
+          "publishedOn": "2026-12-24T08:20:09.000Z",
+          "wordCount": null,
+          "title": "Cloudflare WAF 導入 3 階段，打造 AI 時代的網站防護",
+          "imageUrl": null
+        },
+        {
+          "id": "https://uat.chirue.com/?p=16527",
+          "author": "Susan",
+          "description": "愛沙尼亞政府服務高度數位化，且長期面對強大鄰國的網路威脅。愛沙尼亞曾被蘇聯佔領近 50 年，獨立後積極親近西方 […]",
+          "link": "https://uat.chirue.com/ddos-attack-solution-estonia/",
+          "publishedOn": "2026-12-18T08:30:10.000Z",
+          "wordCount": null,
+          "title": "愛沙尼亞導入 Cloudflare 解決 DDoS 攻擊 攻擊影響從 59% 降到 12%",
+          "imageUrl": null
+        },
         {
           "id": "https://www.chirue.com/?p=16527",
           "author": "Susan",
@@ -499,6 +509,16 @@
           "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/shine-6.jpg"
         },
         {
+          "id": "https://uat.chirue.com/?p=16440",
+          "author": "Fany",
+          "description": "Proxmox Datacenter Manager 1.2（簡稱 PDM 1.2）於 2026 年 12 月 […]",
+          "link": "https://uat.chirue.com/proxmox-datacenter-manager-1-2/",
+          "publishedOn": "2026-12-08T07:13:21.000Z",
+          "wordCount": null,
+          "title": "Proxmox Datacenter Manager 1.2 正式發布：十大強化重點一次看懂",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.chirue.com/?p=16440",
           "author": "Fany",
           "description": "Proxmox Datacenter Manager 1.2（簡稱 PDM 1.2）於 2026 年 12 月 […]",
@@ -507,6 +527,16 @@
           "wordCount": 2247,
           "title": "Proxmox Datacenter Manager 1.2 正式發布：十大強化重點一次看懂",
           "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/proxmox-datacenter-manager-1-2-main-visual-1.jpg"
+        },
+        {
+          "id": "https://uat.chirue.com/?p=16427",
+          "author": "Fany",
+          "description": "Proxmox Virtual Environment 9.3（Proxmox VE 9.3，簡稱 PVE 9 […]",
+          "link": "https://uat.chirue.com/proxmox-ve-9-3-new-features/",
+          "publishedOn": "2026-12-07T02:32:54.000Z",
+          "wordCount": null,
+          "title": "Proxmox VE 9.3 更新正式發布：八大強化重點一次看懂",
+          "imageUrl": null
         },
         {
           "id": "https://www.chirue.com/?p=16427",
