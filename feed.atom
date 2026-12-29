@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-28T05:43:53.117Z</updated>
+    <updated>2026-12-29T06:43:59.862Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
@@ -37,6 +37,16 @@ P.S. 這是我的BlogBlog 同樂會 - 2026 年 12 月的投稿文章。本月主
 這幾年，我在溝通的時候被形塑為，直接點出問題在哪裡，解決方案是哪些，有可行的機率為多少。可以就做，不行就換其他方案。就這樣，沒額外訊息。]]></summary>
         <author>
             <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare WAF 導入 3 階段，打造 AI 時代的網站防護]]></title>
+        <id>https://www.chirue.com/?p=16555</id>
+        <link href="https://www.chirue.com/cloudflare-waf-deployment/"/>
+        <updated>2026-12-24T08:20:09.000Z</updated>
+        <summary type="html"><![CDATA[Cloudflare WAF 是雲端的應用程式防火牆，可以在攻擊到達網站主機之前先攔截。但導入 Cloudfl […]]]></summary>
+        <author>
+            <name>Susan</name>
         </author>
     </entry>
     <entry>

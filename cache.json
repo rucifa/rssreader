@@ -476,8 +476,18 @@
     {
       "title": "齊瑞科技",
       "feedUrl": "https://www.chirue.com/feed/",
-      "siteUrl": "https://uat.chirue.com",
+      "siteUrl": "https://www.chirue.com",
       "articles": [
+        {
+          "id": "https://www.chirue.com/?p=16555",
+          "author": "Susan",
+          "description": "Cloudflare WAF 是雲端的應用程式防火牆，可以在攻擊到達網站主機之前先攔截。但導入 Cloudfl […]",
+          "link": "https://www.chirue.com/cloudflare-waf-deployment/",
+          "publishedOn": "2026-12-24T08:20:09.000Z",
+          "wordCount": 2334,
+          "title": "Cloudflare WAF 導入 3 階段，打造 AI 時代的網站防護",
+          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/cloudflare-waf-website-protection-ai-era.jpg"
+        },
         {
           "id": "https://uat.chirue.com/?p=16555",
           "author": "Susan",
