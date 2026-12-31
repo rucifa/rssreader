@@ -130,16 +130,6 @@
           "wordCount": 2186,
           "title": "Expanded Font Fallbacks",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=398844",
-          "author": "Geoff Graham",
-          "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/a/alpha/",
-          "publishedOn": "2026-12-01T17:39:54.000Z",
-          "wordCount": 2948,
-          "title": "alpha()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -252,21 +242,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
-          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "publishedOn": "2026-12-01T10:00:00.000Z",
-          "wordCount": 6223,
-          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
         }
       ]
     },
