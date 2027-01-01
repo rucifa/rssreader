@@ -120,16 +120,6 @@
           "wordCount": 3484,
           "title": "translate3d()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396152",
-          "author": "Geoff Graham",
-          "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/expanded-font-fallbacks/",
-          "publishedOn": "2026-12-02T15:03:43.000Z",
-          "wordCount": 2186,
-          "title": "Expanded Font Fallbacks",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
         }
       ]
     },
@@ -250,6 +240,36 @@
       "feedUrl": "https://ivonblog.com/index.xml",
       "siteUrl": "https://ivonblog.com/",
       "articles": [
+        {
+          "id": "https://ivonblog.com/posts/timeline-2027/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "金、暴力、SEX！年齡驗證 本頁面含有成人、暴力、血腥內容，請問您是否已成年？若您尚未成年，請點選「否」離開本頁面。",
+          "link": "https://ivonblog.com/posts/timeline-2027/",
+          "publishedOn": "2026-12-31T16:00:01.000Z",
+          "wordCount": 974,
+          "title": "2027年動態牆",
+          "imageUrl": null
+        },
+        {
+          "id": "https://ivonblog.com/posts/timeline-2027/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "html.content-warning-locked {\n    overflow: hidden;\n  }\n\n  html:has(#content-warning-accepted:not(:target) + .content-warning-overlay) {\n    overflow: hidden;\n  }\n\n  .content-warning-close-target {\n    position: fixed;\n    width: 1px;\n    height: 1px;\n    opacity: 0;\n    pointer-events: none;\n  }\n\n  #content-warning-accepted:target + .content-warning-overlay {\n    display: none;\n  }\n\n  .content-warning-overlay {\n    position: fixed;\n    inset: 0;\n    z-index: 1000;\n    display: grid;\n    place-items: center;\n    padding: 1.25rem;\n    background: rgba(0, 0, 0, 0.68);\n    color: #333333;\n    overflow: auto;\n  }\n\n  .content-warning-dialog {\n    width: min(92vw, 520px);\n    padding: 1.35rem 1.25rem 1.25rem;\n    text-align: center;\n    background:\n    linear-gradient(180deg, #ffffff 0%, #eeeeee…",
+          "link": "https://ivonblog.com/posts/timeline-2027/",
+          "publishedOn": "2026-12-31T16:00:01.000Z",
+          "wordCount": 974,
+          "title": "2027年動態牆",
+          "imageUrl": null
+        },
+        {
+          "id": "https://ivonblog.com/posts/linux-learning-history-5th-year/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "PC和NB全面轉用Linux系統，輾轉已經過了5年了啊。\nI use Debian Stable with KDE Plasma with Yuyuko btw.\n\n  \n\n日常辦公和玩Steam遊戲都在Linux進行。\n真的跨過一年必定distro hopping的魔咒了…從Arch到Ubuntu，再到Debian，沒有重灌系統，撐了一年以上了。",
+          "link": "https://ivonblog.com/posts/linux-learning-history-5th-year/",
+          "publishedOn": "2026-12-31T04:00:00.000Z",
+          "wordCount": 1075,
+          "title": "使用Linux當主力電腦五年的心得：穩定勝過滾動更新的不安定",
+          "imageUrl": "https://ivonblog.com/posts/linux-learning-history-5th-year/featured.webp"
+        },
         {
           "id": "https://ivonblog.com/posts/android-custom-rom-without-root/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
@@ -409,16 +429,6 @@
           "wordCount": 659,
           "title": "高雄、Marashy、東方Project鋼琴音樂會、開源的魔理沙八卦爐",
           "imageUrl": "https://ivonblog.com/posts/marasy-genso-yugi-piano-concert-2026-in-kaohsiung/featured.webp"
-        },
-        {
-          "id": "https://ivonblog.com/posts/meeting-with-itsxiaobai/",
-          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
-          "description": "居然真的跟寫blog的好友見面了，對方甚至還是高中生。因爲爲了參與對方發起類似瓶中信的簽名計劃而見面，幸好我沒有被賣去柬埔寨。\n又遇到了一個上網都開著NoScript的瘋子（稱讚味）\n對方不好意思露面，所以我順手從包裡拿出Fumo給他遮一下。",
-          "link": "https://ivonblog.com/posts/meeting-with-itsxiaobai/",
-          "publishedOn": "2026-12-01T18:00:00.000Z",
-          "wordCount": 665,
-          "title": "與小白見面討論Surface Linux與Degoogle經驗分享",
-          "imageUrl": "https://ivonblog.com/posts/meeting-with-itsxiaobai/featured.webp"
         }
       ]
     },
@@ -433,6 +443,16 @@
       "feedUrl": "https://www.chirue.com/feed/",
       "siteUrl": "https://www.chirue.com",
       "articles": [
+        {
+          "id": "https://www.chirue.com/?p=16615",
+          "author": "Susan",
+          "description": "Proxmox VE 8 停止支援，為什麼要盡快升級？ Proxmox VE 8 升級 9 不只是為了資安，也 […]",
+          "link": "https://www.chirue.com/proxmox-ve-8-to-9-upgrade/",
+          "publishedOn": "2026-12-31T06:09:56.000Z",
+          "wordCount": 2351,
+          "title": "Proxmox VE 8 升級 9 實作，4 個階段完成企業主機升級",
+          "imageUrl": "https://www.chirue.com/wp-content/uploads/2026/12/proxmox-ve-8-to-9-upgrade-1024x768.jpg"
+        },
         {
           "id": "https://www.chirue.com/?p=16555",
           "author": "Susan",

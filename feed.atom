@@ -2,10 +2,93 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rucifa.github.io/rssreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-31T05:50:21.222Z</updated>
+    <updated>2027-01-01T06:12:17.728Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://rucifa.github.io/rssreader/index.html"/>
     <link rel="self" href="https://rucifa.github.io/rssreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2027年動態牆]]></title>
+        <id>https://ivonblog.com/posts/timeline-2027/</id>
+        <link href="https://ivonblog.com/posts/timeline-2027/"/>
+        <updated>2026-12-31T16:00:01.000Z</updated>
+        <summary type="html"><![CDATA[金、暴力、SEX！年齡驗證 本頁面含有成人、暴力、血腥內容，請問您是否已成年？若您尚未成年，請點選「否」離開本頁面。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027年動態牆]]></title>
+        <id>https://ivonblog.com/posts/timeline-2027/</id>
+        <link href="https://ivonblog.com/posts/timeline-2027/"/>
+        <updated>2026-12-31T16:00:01.000Z</updated>
+        <summary type="html"><![CDATA[html.content-warning-locked {
+    overflow: hidden;
+  }
+
+  html:has(#content-warning-accepted:not(:target) + .content-warning-overlay) {
+    overflow: hidden;
+  }
+
+  .content-warning-close-target {
+    position: fixed;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  #content-warning-accepted:target + .content-warning-overlay {
+    display: none;
+  }
+
+  .content-warning-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: 1.25rem;
+    background: rgba(0, 0, 0, 0.68);
+    color: #333333;
+    overflow: auto;
+  }
+
+  .content-warning-dialog {
+    width: min(92vw, 520px);
+    padding: 1.35rem 1.25rem 1.25rem;
+    text-align: center;
+    background:
+    linear-gradient(180deg, #ffffff 0%, #eeeeee…]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proxmox VE 8 升級 9 實作，4 個階段完成企業主機升級]]></title>
+        <id>https://www.chirue.com/?p=16615</id>
+        <link href="https://www.chirue.com/proxmox-ve-8-to-9-upgrade/"/>
+        <updated>2026-12-31T06:09:56.000Z</updated>
+        <summary type="html"><![CDATA[Proxmox VE 8 停止支援，為什麼要盡快升級？ Proxmox VE 8 升級 9 不只是為了資安，也 […]]]></summary>
+        <author>
+            <name>Susan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[使用Linux當主力電腦五年的心得：穩定勝過滾動更新的不安定]]></title>
+        <id>https://ivonblog.com/posts/linux-learning-history-5th-year/</id>
+        <link href="https://ivonblog.com/posts/linux-learning-history-5th-year/"/>
+        <updated>2026-12-31T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[PC和NB全面轉用Linux系統，輾轉已經過了5年了啊。
+I use Debian Stable with KDE Plasma with Yuyuko btw.
+
+  
+
+日常辦公和玩Steam遊戲都在Linux進行。
+真的跨過一年必定distro hopping的魔咒了…從Arch到Ubuntu，再到Debian，沒有重灌系統，撐了一年以上了。]]></summary>
+        <author>
+            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Manual Vs. Automated Accessibility Testing: Where Each One Failed Me]]></title>
         <id>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</id>
@@ -637,36 +720,6 @@ Strings in text-overflow: A Win for Truncated Text! originally handwritten and p
 translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Gabriel Shoyombo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
-        <id>https://css-tricks.com/?p=396152</id>
-        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
-        <updated>2026-12-02T15:03:43.000Z</updated>
-        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
-@font-face {
-  font-family: "NewFont";
-  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
-  font-display: swap;
-  font-weight: 200 700;
-}
-It’s declared on …
-Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[與小白見面討論Surface Linux與Degoogle經驗分享]]></title>
-        <id>https://ivonblog.com/posts/meeting-with-itsxiaobai/</id>
-        <link href="https://ivonblog.com/posts/meeting-with-itsxiaobai/"/>
-        <updated>2026-12-01T18:00:00.000Z</updated>
-        <summary type="html"><![CDATA[居然真的跟寫blog的好友見面了，對方甚至還是高中生。因爲爲了參與對方發起類似瓶中信的簽名計劃而見面，幸好我沒有被賣去柬埔寨。
-又遇到了一個上網都開著NoScript的瘋子（稱讚味）
-對方不好意思露面，所以我順手從包裡拿出Fumo給他遮一下。]]></summary>
-        <author>
-            <name>infoivonblog.nkfjt@aleeas.com (Ivon Huang)</name>
         </author>
     </entry>
 </feed>
