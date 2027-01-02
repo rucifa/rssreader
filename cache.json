@@ -110,16 +110,6 @@
           "wordCount": 2621,
           "title": "Strings in text-overflow: A Win for Truncated Text!",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=394943",
-          "author": "Gabriel Shoyombo",
-          "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
-          "publishedOn": "2026-12-03T16:26:16.000Z",
-          "wordCount": 3484,
-          "title": "translate3d()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -128,6 +118,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
+          "link": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "publishedOn": "2026-12-31T09:00:00.000Z",
+          "wordCount": 4515,
+          "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
           "author": "hello@smashingmagazine.com (Mythili Raju)",
@@ -240,6 +245,16 @@
       "feedUrl": "https://ivonblog.com/index.xml",
       "siteUrl": "https://ivonblog.com/",
       "articles": [
+        {
+          "id": "https://ivonblog.com/posts/timeline-j/",
+          "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
+          "description": "",
+          "link": "https://ivonblog.com/posts/timeline-j/",
+          "publishedOn": "2026-12-31T16:00:01.000Z",
+          "wordCount": 603,
+          "title": "2027年動態牆",
+          "imageUrl": null
+        },
         {
           "id": "https://ivonblog.com/posts/timeline-2027/",
           "author": "infoivonblog.nkfjt@aleeas.com (Ivon Huang)",
